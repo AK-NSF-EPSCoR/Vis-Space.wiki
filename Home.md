@@ -1,8 +1,7 @@
 # Welcome to the DTN wiki!
 
-This wiki is a repository for helpful information for using the Decision Theater North room, system, network. Links to the right to find the answer to your questions, to troubleshoot, or just to get acquainted with the DTN.
-
 ![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
+This wiki is a repository for helpful information for using the Decision Theater North room, system, network. Links to the right to find the answer to your questions, to troubleshoot, or just to get acquainted with the DTN.
 
 ## General DTN How To's
 
