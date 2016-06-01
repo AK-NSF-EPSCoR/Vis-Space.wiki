@@ -9,7 +9,7 @@ This wiki is a repository for helpful information for using the Decision Theater
 
 ## [DTN Room Rules](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/DTN-Rules)
 
-## Troubleshooting & contacts DTN system
+## Troubleshooting & contacts
 
 ##Repositories
 
