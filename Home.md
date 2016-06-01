@@ -6,7 +6,7 @@
 
 ## DTN Tech Info
 
-## DTN room rules
+## [DTN Room Rules](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/DTN-Rules)
 
 ## Troubleshooting & contacts DTN system
 
