@@ -2,8 +2,13 @@
 
 ![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
 
+## General DTN How To's
 
-##Info
+## DTN Tech Info
+
+## DTN room rules
+
+## Troubleshooting & contacts DTN system
 
 ##Repositories
 
