@@ -1,3 +1,27 @@
-* dfhdfg 
-2. fsgfdg
-* gsfg
+* [[Home|Home]]
+
+***
+
+* How To
+ + [[Login to DTN Account|Login to DTN account]]
+ + [[Get to Desktop|Get to Desktop]]
+ + [[Turn the System On and Off|Turning the System On and Off]]
+ + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
+
+***
+
+* Info
+ + Modes
+   - [[DTN Mode|DTN Mode]]
+    - [[Classroom Mode|Classroom Mode]]
+ + [[Hydra Tech Details|Hydra Tech Details]]
+ + [[Network Details|Network Details]]
+ + [[Installed Software and Guides|Software]]
+ + [[WIFI|WIFI]]
+
+***
+
+* [[Rules|DTN Rules]]
+
+***
+
