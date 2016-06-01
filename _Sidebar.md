@@ -1,8 +1,8 @@
-* [[Home|Home]]
+## [[Home|Home]]
 
 ***
 
-* How To
+## How To
  + [[Login to DTN Account|Login to DTN account]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
@@ -10,7 +10,7 @@
 
 ***
 
-* Info
+## Info
  + Modes
    - [[DTN Mode|DTN Mode]]
     - [[Classroom Mode|Classroom Mode]]
@@ -21,11 +21,11 @@
 
 ***
 
-* [[Rules|DTN Rules]]
+## [[Rules|DTN Rules]]
 
 ***
 
-* Troubleshooting
+## Troubleshooting
  + [[Monitors|Monitors]]
  + [[Video Conferencing|Video Conferencing]]
  + [[Powershow|Powershow]]
