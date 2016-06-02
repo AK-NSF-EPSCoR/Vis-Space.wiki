@@ -2,7 +2,7 @@
 
 ***
 
-## How To
+## [[How To|How To]]
  + [[Login to DTN Account|Login to DTN account]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
@@ -10,10 +10,9 @@
 
 ***
 
-## Info
- + Modes
-   - [[DTN Mode|DTN Mode]]
-    - [[Classroom Mode|Classroom Mode]]
+## [[Info|Info]]
+ + [[DTN Mode|DTN Mode]]
+ + [[Classroom Mode|Classroom Mode]]
  + [[Hydra Tech Details|Hydra Tech Details]]
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
@@ -25,7 +24,7 @@
 
 ***
 
-## Troubleshooting
+## [[Troubleshooting|Troubleshooting]]
  + [[Monitors|Monitors]]
  + [[Video Conferencing|Video Conferencing]]
  + [[Powershow|Powershow]]
