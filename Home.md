@@ -8,15 +8,13 @@ This wiki will help you use the Decision Theater North room, system, and network
 
 ### [[Info|Info]]     
 
-### [[How To's|How To's]]     
+### [[How To's|How To]]     
 
 ### Upload and Presentation
 
 ### [[Troubleshooting|Troubleshooting]]     
 
-### [[Rules|Rules]]     
-
-### [Back to GitHub](https://github.com/)
+### [[Rules|DTN Rules]]     
 
 ### Repositories
 
