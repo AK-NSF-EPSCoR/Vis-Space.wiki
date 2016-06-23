@@ -19,6 +19,6 @@ This wiki will help you use the Decision Theater North room, system, and network
 ### Repositories
 
 ### Useful Links
-[Decision Theater North Website](http://dtn.alaska.edu/new.html)
+[Decision Theater North Website](http://dtn.alaska.edu)
 
 [Back to Github](https://github.com/)
