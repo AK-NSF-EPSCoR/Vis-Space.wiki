@@ -17,7 +17,7 @@
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
- + [[Videos|Videos]]
+ + [[Using Videos|Using Videos]]
 
 ***
 
