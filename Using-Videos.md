@@ -22,5 +22,6 @@ In our workings with PowerPoint 2013, we have discovered that what Microsoft con
 
 * We recommend using the WMV format, as it loads the fastest out of any video formats tested.
 * If you need to use MPEG-4 videos, make sure to use H.264 as your encoder and be aware that PowerPoint sometimes will perform further video processing on launch that may reduce video quality and increase startup time.
+* At the present time, the only internet videos that can be embedded into a PowerPoint presentation destined for the DTN are YouTube videos, and you need to do it with a plugin, as Microsoft requires us to have a Microsoft Account to embed any videos through the normal way. 
 
 If you notice anything else behaving oddly, please notify the DTN team so we can investigate. Thank you.
