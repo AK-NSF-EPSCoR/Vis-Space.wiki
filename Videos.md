@@ -1,4 +1,4 @@
-# Troubleshooting Videos and Video Codecs
+# Videos and Video Codecs
 
 ## Overview
 
