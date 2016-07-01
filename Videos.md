@@ -21,6 +21,6 @@ Microsoft has a list of supported video formats in PowerPoint 2013 and 2016 here
 In our workings with PowerPoint 2013, we have discovered that what Microsoft considers to be "working" isn't always what we'd generally expect, so here's what we've experienced so far when working with videos in PowerPoint 2013. If we've updated the DTN and some of these things change, please notify the DTN team so we can verify them and update this list.
 
 * We recommend using the WMV format, as it loads the fastest out of any video formats tested.
-* If you need to use MPEG-4 videos, make sure to use H.264 as your encoder and be aware that PowerPoint sometimes will perform further video processing on launch that may reduce video quality
+* If you need to use MPEG-4 videos, make sure to use H.264 as your encoder and be aware that PowerPoint sometimes will perform further video processing on launch that may reduce video quality and increase startup time.
 
 If you notice anything else behaving oddly, please notify the DTN team so we can investigate. Thank you.
