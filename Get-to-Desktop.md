@@ -1,7 +1,7 @@
-#How to Get to Desktop
+# Showing the Desktop
 
-If you have a lot of tabs and windows open on DTN's 7 screens, here is a quick keyboard shortcut to minimize all open windows to easily access the desktop:
+If you want to quickly show the desktop background, press <kbd>Windows Key</kbd> + <kbd>D</kbd> to hide all open windows.
 
-Press the Windows logo key +D
+Pressing <kbd>Windows Key</kbd> + <kbd>D</kbd> again (before clicking anything else) will show all the hidden windows again.
 
-for more Microsoft windows keyboard shortcuts you can click [here](https://support.microsoft.com/en-us/kb/126449).
+For more Microsoft windows keyboard shortcuts you can click [here](https://support.microsoft.com/en-us/kb/126449).
