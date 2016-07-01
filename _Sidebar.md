@@ -17,6 +17,7 @@
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
+ + [[Videos|Videos]]
 
 ***
 
@@ -28,7 +29,6 @@
  + [[Monitors|Monitors]]
  + [[Video Conferencing|Video Conferencing]]
  + [[Powershow|Powershow]]
- + [[Videos|Videos]]
 
 ***
 
