@@ -1,0 +1,7 @@
+# DTN Mode
+
+If you need just the computer to drive the 7 main displays, DTN Mode is for you. It just turns on just those 7 displays maps them to the outputs on the back of the computer, nothing else. This mode is simple, but does not allow users to plug their own machines into the wall panels.
+
+# Classroom Mode
+
+If you need to show content from a laptop plugged into a wall panel, Classroom Mode is for you. It turns on the 7 main displays and maps them to the outputs on the back of the main computer, but opens up options on the touch panel that allow you to change what inputs show on any of the screens. This allows you to plug a laptop or other computer into one of the wall panels and show that content on any of the DTN's screens.
