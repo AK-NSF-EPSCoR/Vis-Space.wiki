@@ -1,3 +1,5 @@
+When you first power on DTN, you'll be given the option to select a mode. Below is a list of these modes, what they do, and what they're good for.
+
 # DTN Mode
 
 If you need just the computer to drive the 7 main displays, DTN Mode is for you. It just turns on just those 7 displays maps them to the outputs on the back of the computer, nothing else. This mode is simple, but does not allow users to plug their own machines into the wall panels.
