@@ -1,12 +1,8 @@
-# Videos and Video Codecs
-
-## Overview
-
-This document contains what we've learned from working with videos, both online and local, in the DTN so far. If you suspect this document is out of date, please verify that submit changes to the DTN team.
+This document contains what we've learned from working with videos, both online and local, in the DTN so far. If you suspect this document is out of date, please verify that and submit changes to the DTN team.
 
 ## Video Resolutions
 
-Before starting your project, be aware that most video encoders (including all the ones recommended below) do not support exporting video at the full resolution of all the screens in the DTN (13,440px x 1080px). If you find one that does, please let the DTN team know.
+Before starting your project, be aware that most video encoders (including all the ones recommended below) do not support exporting video at the full resolution of all the screens in the DTN (13,440px x 1080px). If you find one that does, please let the DTN team know, because we'd really like to recommend it here.
 
 ## PowerPoint
 
