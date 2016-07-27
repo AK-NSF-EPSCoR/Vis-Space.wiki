@@ -1,16 +1,8 @@
-## [[Home|Home]]
-
-***
-
-## [[How To|How To]]
- + [[Login to DTN Account|Login to DTN account]]
- + [[Get to Desktop|Get to Desktop]]
- + [[Turn the System On and Off|Turning the System On and Off]]
- + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
-
-***
+# [[Home|Home]]
 
 ## [[Info|Info]]
+ + [[Rules|DTN Rules]]
+ + [[Screen Modes|Screen Modes]]
  + [[DTN Mode|DTN Mode]]
  + [[Classroom Mode|Classroom Mode]]
  + [[Hydra Tech Details|Hydra Tech Details]]
@@ -19,11 +11,11 @@
  + [[WIFI|WIFI]]
  + [[Using Videos|Using Videos]]
 
-***
-
-## [[Rules|DTN Rules]]
-
-***
+## [[How To|How To]]
+ + [[Login to DTN Account|Login to DTN account]]
+ + [[Get to Desktop|Get to Desktop]]
+ + [[Turn the System On and Off|Turning the System On and Off]]
+ + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
 
 ## [[Troubleshooting|Troubleshooting]]
  + [[Monitors|Monitors]]
@@ -32,4 +24,4 @@
 
 ***
 
-[[How to Edit this Wiki|https://help.github.com/articles/about-github-wikis/]]
+[[Editing this Wiki|https://help.github.com/articles/about-github-wikis/]]
