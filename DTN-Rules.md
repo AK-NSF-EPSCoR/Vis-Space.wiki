@@ -1,7 +1,6 @@
-#Room Rules for DTN
+The rules for using DTN are simple:
 
-Rules for DTN are simple:
-* No food or drink
-* No flashdrives used on the DTN computer
-* Leave the room as you found it
-* Report any issues to DTN staff
+1. No food or drinks in the room.
+2. Don't plug flash drives into any DTN computer without permission from the DTN staff.
+3. Leave the room as you found it.
+4. Report any issues to DTN staff.
