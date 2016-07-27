@@ -1,5 +1,5 @@
-### [[DTN Mode|DTN Mode]]
-### [[Classroom Mode|Classroom Mode]]
+### [[Rules|DTN Rules]]
+### [[Screen Modes|Screen Modes]]
 ### [[Hydra Tech Details|Hydra Tech Details]]
 ### [[Network Details|Network Details]]
 ### [[Installed Software and Guides|Software]]
