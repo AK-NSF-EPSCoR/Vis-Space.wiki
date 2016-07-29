@@ -18,5 +18,6 @@ This wiki will help you use the Decision Theater North room, system, and network
 ### Useful Links
 [Decision Theater North Website](http://dtn.alaska.edu)
 
-Want to reserve the DTN? Contact us via [http://www.dtn.alaska.edu/contact](http://www.dtn.alaska.edu/contact)!
+Want to reserve the DTN? Contact us via [http://www.dtn.alaska.edu/contact](http://www.dtn.alaska.edu/contact)!  
+
 [Back to Github](https://github.com/)
