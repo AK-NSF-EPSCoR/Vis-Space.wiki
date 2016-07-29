@@ -1,6 +1,6 @@
 # DTN Main Computers (Hydra)
 
-This list only applies to machines that are provisioned through Chef. As of July 27, 2016 the only machine provisioned through Chef is the machine that runs the Dev Room's main setup (Wyrm).
+This list only applies to machines that are provisioned through Chef. As of July 27, 2016 the only machine provisioned through [Chef](https://github.alaska.edu/DTN/dtn-hydra) is the machine that runs the Dev Room's main setup (Wyrm).
 
 ## Operating System
 
