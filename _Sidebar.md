@@ -8,6 +8,7 @@
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
  + [[Using Videos|Using Videos]]
+ + [[Physical Access|Physical Access]]
 
 ## [[How To|How To]]
  + [[Login to DTN Account|Login to DTN account]]
