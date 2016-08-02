@@ -1,23 +1,20 @@
 # Welcome to the DTN wiki!
 
 ![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
-This wiki will help you use the Decision Theater North room, system, and network. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities DTN. This is how we do things at DTN!    
+This wiki will help you use the Decision Theater North room, system, and network. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities DTN. This is how we do things at DTN!
 
-### [[Info|Info]]     
+# Index
 
-### [[How To's|How To]]     
+### [[Info|Info]]
 
-### Upload and Presentation
+### [[Rules|DTN Rules]]
 
-### [[Troubleshooting|Troubleshooting]]     
+### [[How To's|How To]]
 
-### [[Rules|DTN Rules]]     
+### [[Troubleshooting|Troubleshooting]]
 
-### Repositories
+# Other Links
 
-### Useful Links
 [Decision Theater North Website](http://dtn.alaska.edu)
 
-Want to reserve the DTN? Contact us via [http://www.dtn.alaska.edu/contact](http://www.dtn.alaska.edu/contact)!  
-
-[Back to Github](https://github.com/)
+Want to reserve the DTN? [Contact Us!](http://www.dtn.alaska.edu/contact)
