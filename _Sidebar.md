@@ -18,7 +18,6 @@
  + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
 
 ## [[Troubleshooting|Troubleshooting]]
- + [[Monitors|Monitors]]
  + [[Video Conferencing|Video Conferencing]]
  + [[Powershow|Powershow]]
 
