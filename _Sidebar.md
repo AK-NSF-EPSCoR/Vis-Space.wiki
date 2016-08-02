@@ -9,7 +9,7 @@
  + [[WIFI|WIFI]]
  + [[Using Videos|Using Videos]]
  + [[Physical Access|Physical Access]]
- + [[Contact Us|Contact]]
+ + [Contact Us](http://www.dtn.alaska.edu/contact)
 
 ## [[How To|How To]]
  + [[Login to DTN Account|Login to DTN account]]
