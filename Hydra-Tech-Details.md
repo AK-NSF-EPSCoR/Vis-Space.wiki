@@ -2,6 +2,10 @@ Hydra is the Windows 10 system hosting the primary monitors used in DTN visualiz
 
 More details regarding the configuration of Hydra (using chef) are available at https://github.alaska.edu/DTN/dtn-hydra (login using UA credentials.)
 
+## Software
+
+For more information about the software on the primary DTN machine, see [[Software]].
+
 ## User Accounts
 
 While the primary computer in DTN is provisioned by OIT and any user with a UA account can use that to log in, there are 2 user accounts that are specific to the main DTN machine and machines like it.
