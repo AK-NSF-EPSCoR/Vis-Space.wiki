@@ -1,4 +1,4 @@
-The DTN has a very sophisticated video conferencing setup. As such, it tends to go wrong in very... sophisticated ways. Here's what we've seen go wrong while attempting to video conference, and what (if anything) can be done to fix it.
+The DTN has a very sophisticated video conferencing setup, so it tends to break in very sophisticated ways. Here's what we've seen go wrong while attempting to video conference, and what (if anything) can be done to fix it.
 
 # Troubleshooting Video Conferencing
 
