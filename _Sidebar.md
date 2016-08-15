@@ -7,7 +7,7 @@
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
- + [[Using Videos|Using Videos]]
+ + [[Presenting Videos in DTN|Presenting Videos in DTN]]
  + [[Physical Access|Physical Access]]
  + [Contact Us](http://www.dtn.alaska.edu/contact)
 
