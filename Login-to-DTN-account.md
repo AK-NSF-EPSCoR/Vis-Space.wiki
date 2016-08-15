@@ -1,4 +1,4 @@
-# Logging In to the DTN Computers
+# Logging into the DTN Computers
 
 ## Main Computer (Hydra)
 
