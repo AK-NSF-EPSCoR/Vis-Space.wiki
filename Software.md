@@ -2,6 +2,12 @@
 
 This list only applies to machines that are provisioned through Chef. As of July 27, 2016 the only machine provisioned through [Chef](https://github.alaska.edu/DTN/dtn-hydra) is the machine that runs the Dev Room's main setup (Wyrm).
 
+## Hosts
+
+The DTN production and development system hostnames are managed by UAF OIT's Active Directory.  
+* Hydra is the hostname used internally to denote the production DTN system.
+* Wyrm is the hostname used internally to denote the dev DTN system.
+
 ## Operating System
 
 * Windows 10 Enterprise (managed by OIT)
