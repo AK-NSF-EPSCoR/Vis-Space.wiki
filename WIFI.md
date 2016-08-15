@@ -1,1 +1,1 @@
-DTN has its own designated wifi network, and if you're lucky we can give you the password. Ask a DTN team member for help.
+DTN has its own designated wifi network. Ask a DTN team member for help logging in.
