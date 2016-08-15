@@ -1,4 +1,12 @@
-## Should you turn off the main computer when you're done?
+## How do I turn the screens on and off?
+
+To turn the screens on and off, touch the power button on the touch panel behind the podium.
+
+## How do I turn the computer on?
+
+The computer is located behind the wall, so if it's off come and [ask us](http://www.dtn.alaska.edu/contact) and we'll turn it on for you.
+
+## Should I turn off the main computer when I'm done?
 
 Short Answer:
 
