@@ -17,6 +17,7 @@
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
  + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
+ + [[Operate the DTN using keyboard shortcuts and stretch PowerPoint over 7 screens|Operating the DTN and using keyboard shortcuts]]
 
 ## Troubleshooting
  + [[Video Conferencing|Video Conferencing]]
