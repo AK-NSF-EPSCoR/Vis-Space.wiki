@@ -1,5 +1,9 @@
 ## Operating the DTN and using keyboard shortcuts
 
+#### To find the mouse cursor:
+* Ctrl (both left and right control work)
+
+
 #### To minimize a PowerPoint/PowerShow presentation:
 * Win + D
 * **To maximize it again:**
