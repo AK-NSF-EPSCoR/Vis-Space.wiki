@@ -2,4 +2,4 @@
 ### [[Get to Desktop|Get to Desktop]]
 ### [[Turn the System On and Off|Turning the System On and Off]]
 ### [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
-### [[Operating the DTN and using keyboard shortcuts|Operate the DTN using keyboard shortcuts and stretch PowerPoint over 7 screens]]
+### [[Operate the DTN using keyboard shortcuts and stretch PowerPoint over 7 screens|Operating the DTN and using keyboard shortcuts]]
