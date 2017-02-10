@@ -13,6 +13,7 @@
  + [Contact Us](http://www.dtn.alaska.edu/contact)
 
 ## How To
+ + [[Schedule a Video Conference|Schedule a Video Conference]]
  + [[Login to DTN Account|Login to DTN account]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
