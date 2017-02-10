@@ -1,0 +1,13 @@
+## How to Set Up a Video Conference in the Decision Theater North
+
+#### For scheduling a video conference through the University's system wide video conferencing network please contact OIT:
+1. To file a formal request with OIT, please go to: [The Communication & Collaboration page](http://www.alaska.edu/oit/servicecatalog/#id=145)
+1. You will need to know the location you would like to connect to.
+1. If you would like the conference streamed or recorded, let OIT know during your initial request.
+1. Video conference requests should be made 48 hours in advance to allow for appropriate configuration time.
+1. If your conference is scheduled for a time outside of standard business hours, or involves a request for an extended or rural University of Alaska campus, K-12 School Access site, or a site outside the state please allow 7 days in advance for preparation.
+
+#### For setting up audio conference only:
+1. The room is also equipped with a Cisco teleconference unit. To use it on its own, you do not need to schedule with OIT.
+1. The unit's number is (907) 474-6459
+1. If you would like to use this unit in addition to your video conference, give the number to OIT during your video conference request
