@@ -32,7 +32,23 @@ Original Google Doc: https://docs.google.com/document/d/1P5EAwMtoTZj_6k-oTsxImDg
         * http://elevr.com/
 
 ## Photogrammetry
-(To be added)
+* The process of converting a collection of photos (2d or 360) into a 3-dimensional environment or model.
+
+### Software Examples
+* RealityCapture
+* Agisoft PhotoScan
+* AutoDesk Software (Recap, Remake)
+* 3Df Zephyr
+* Regard3d
+    * http://www.regard3d.org/
+* Walkabout Worlds
+    * http://walkaboutworlds.com/Walkabout/beta.html
+
+### Hardware Examples
+* Structure Sensor
+    * https://structure.io/
+* Matterport Scanner
+    * https://matterport.com/
 
 ## Live-streaming
 (To be added)
