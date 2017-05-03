@@ -29,7 +29,7 @@
 ## Development Space
 + [[Development Space Hardware|Development Space Hardware]]
 + [[Development Space Software|Development Space Software]]
-+ [[Virtual Reality|Virtual Reality]]
++ [[Virtual Reality Observations|Virtual Reality Observations]]
 
 ***
 
