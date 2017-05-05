@@ -21,7 +21,6 @@
 
 ### Multiplayer
 * Destinations
-* Covert Syndrome
 * Hide & Spook
 * AltspaceVR
 
