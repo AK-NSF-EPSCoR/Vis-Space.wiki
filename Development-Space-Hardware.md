@@ -17,7 +17,7 @@ The DTN Development Space has four powerful computers. One is a mobile Decision 
 
 ### Mobile Decision Theater Station - "Worm"
 * Windows 10 Enterprise Workstation
-    * Ask for access to the DTN login
+    * Ask for access to the primary login
 * CPU - (12x) Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz 2.40 GHz
 * RAM - 64.0 GB
 * Motherboard - (... to be done)
