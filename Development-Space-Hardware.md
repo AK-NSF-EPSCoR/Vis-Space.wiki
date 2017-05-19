@@ -16,9 +16,22 @@ The DTN Development Space has four powerful computers. One is a mobile Decision 
 * Audio - NVIDIA High Definition Audio
 
 ### Mobile Decision Theater Station - "Worm"
+* Windows 10 Enterprise Workstation
+    * Ask for access to the DTN login
+* CPU - (12x) Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz 2.40 GHz
+* RAM - 64.0 GB
+* Motherboard - (... to be done)
+* Graphics - (2x) NVIDIA GeGorce GTX TITAN X
+* Storage - 448 GB Intel Raid 1
+* Audio - NVIDIA High Definition Audio
 
-* (...to be done)
 
 ### Microsoft Surface Studio - "Scribbles" 
 * Ask for access
-* (... to be done) 
+* CPU - (8x) Intel(R) Core(™) i7-6820HQ CPU @ 2.70GHz 2.71GHz
+* RAM - 32.0 GB
+* Motherboard - (... to be done)
+* Graphics - NVIDIA GeForce GTX 980M
+* Storage - 1.81 TB ST2000LM 003 HN-M201RAD
+* Audio - NVIDIA High Definition Audio, Realtek High Definition Audio (SST)
+
