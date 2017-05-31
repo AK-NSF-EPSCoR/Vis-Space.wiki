@@ -15,7 +15,7 @@ This wiki will help you use the Decision Theater North room, system, and network
 
 [Click Here for Tips on Creating and Organizing your Presentation Content]()
 
-[Learn about our Virtual Reality Capabilities]()
+[Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
 
 [Decision Theater North Website](http://dtn.alaska.edu)
 
