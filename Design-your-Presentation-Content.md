@@ -10,3 +10,4 @@
 * SAGE2 in DTN can be used for screen and content sharing and wireless manipulation from a laptop
 * If your content is web accessible, it is easy to resize browsers and web-apps across any number of screens
 * If you have the time and skill, you can also script custom html files to display content across any number of screens in a web browser
+* If you opt to format the DTN presentation as 7 separate files it’s easier to repurpose the slide content into a single-screen presentation for future use in alternate venues since the dimensions remain the same. When you use a single, wide-slide format for DTN and try to repurpose the content for a single-screen presentation there is more work involved in scaling and redesigning the slides. For some presentations this is a non-issue, since they will only be presented in DTN, but for a group trying to leverage support or disseminate research findings at external meetings this becomes a challenge.
