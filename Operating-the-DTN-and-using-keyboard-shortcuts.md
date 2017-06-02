@@ -12,6 +12,7 @@
 #### To supersize the active window over all 7 screens:
 * Ctrl + Shift + M
     * Press the same combination again to downsize the window
+    * For this to work Dual Monitor Tools (DMT) has to be running. If it is not, you can launch it from the Start menu. 
 
 #### How to resize a PowerPoint slide to stretch across all 7 screens?
 * When designing a new presentation:  
