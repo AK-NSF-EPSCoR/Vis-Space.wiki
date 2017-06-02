@@ -13,7 +13,7 @@ This wiki will help you use the Decision Theater North room, system, and network
 * Displaying geo-spatial data with arcGIS or QGIS
 * Google Earth data, custom KML and KMZ files and immersive fly-overs 
 
-[Click Here for Tips on Creating and Organizing your Presentation Content]()
+[Click Here for Tips on Creating and Organizing your Presentation Content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Design-your-Presentation-Content)
 
 [Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
 
