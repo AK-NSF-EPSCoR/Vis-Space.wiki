@@ -21,3 +21,11 @@ The software used will primarily be Blender as an extensive free resource, howev
 <image to be added>
 
 ## Use Cases
+
+### Development Software
+* Software Development engines such as Unity or Unreal engine can take a few file types, however .obj and .fbx are the most straightforward to use. For any software developed for the DTN, export models as one of the above types, and then import it into the projects through the use of file folders or importing directly through the engine.
+
+### Google Tilt Brush
+* The Google Tilt Brush software allows users to import models into the application so that they can be made a part of the scene and drawn around or upon. It uses .obj models, and has a relatively simple import process. 
+* On the computer, going to PC -> Documents -> Tilt Brush ->  Media Library -> Models shows all models that Tilt brush has access to. To add another model, simply add a folder, and place in the .obj file along with the .mtl and relevant textures if they exist. 
+* Then, upon opening up Tilt Brush, select the "..." icon at the bottom of the controller menu for more options and select media library. A list of all models in the earlier folder will then show up if they are the proper file type. Selecting an option from here will load it into Tilt Brush, a process that could take some time depending upon the size of the model file. Clicking on the icon of the loaded model will then load it into the scene, where it can be moved, rotated, and scaled at will using the controllers.
