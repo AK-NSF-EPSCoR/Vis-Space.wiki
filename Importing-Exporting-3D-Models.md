@@ -6,19 +6,21 @@ The software used will primarily be Blender as an extensive free resource, howev
 ## Importing and Exporting Models Using Blender
 * To start, open up Blender to the default project. Depending on the setup, there will be a cube, a camera, and a light. Go ahead and delete all three by either right-clicking on the objects in the 3D view and then pressing the 'x' key, or by right-clicking the objects in the menu in the upper right of the default display.
 
-<image to be added>
+![Default Screen](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/Files_for_Wiki/Modeling_Tutorial/default_screen.PNG)
 
 * To import a model, go to File -> Import and then choose the file type of the downloaded model. Simply locate the model in the location it is stored, along with any textures or additional files it came with, and confirm the import.
 
-<image to be added>
+![Importing Example](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/Files_for_Wiki/Modeling_Tutorial/Importing_1.PNG)
+
+![Importing Example](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/Files_for_Wiki/Modeling_Tutorial/Importing_2.PNG)
 
 * Exporting works much the same as importing, going to File -> Export, and then choosing the desired file type. After choosing a location and confirming, Blender will export the model and associated files such as textures if necessary to the chosen location.
 
-<image to be added>
+![Exporting](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/Files_for_Wiki/Modeling_Tutorial/Export_1.PNG)
 
 * Blender supports most common modeling file types by default, and allows for more options by enabling addons. By going to File -> User Preferences and then clicking on the addons tab, a variety of options are available for expanding the default functionality. Clicking on the Import-Export tab on the left will then narrow down the list of addons to the available additional options for file types.
 
-<image to be added>
+![Addons](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/Files_for_Wiki/Modeling_Tutorial/Addons.PNG)
 
 ## Use Cases
 
