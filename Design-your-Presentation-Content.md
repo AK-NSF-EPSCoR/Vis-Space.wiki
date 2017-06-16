@@ -1,5 +1,7 @@
 ## Tips for organizing your presentation and displaying content:
 
+[**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+
 * **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
 * Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to turn around completely to see the content behind them
 * For this reason, we recommend keeping content on screens 1 and 7 static for most presentations. This can include items such as an agenda, names of presenters, maps, affiliations, logos, organizations, sponsors and other reference items
