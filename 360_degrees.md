@@ -1,153 +1,83 @@
-## FFmpeg Cheat Sheet for 360º video
-Brought to you by [Headjack](https://headjack.io)
+# How to capture, stitch and publish a 360° timelapse 
 
-&nbsp;  
-[FFmpeg](http://ffmpeg.org/) is one of the most powerful tools for video transcoding and manipulation, but it's fairly complex and confusing to use. That's why I decided to create this cheat sheet which shows some of the most often used commands.
+Consumer ready 360° cameras are becoming ever more accessible and many people are experimenting with a variety of 360° content. 
+Out of the many cameras on the market the Ricoh Theta S is one of the most user-friendly, turn-key solutions with lots of built-in features. 
+However, the camera's videos are limited 1920x960 resolution and the Theta+ app only lets you create a timelapse with up to 300 or 400 images. 
+The workaround is to use interval shooting to capture as many images as you'd like at the 5376x2688 to  full resolution and then stitch them
+together manually into an HD video. There are few GUI solutions (especially open-source/free) which let you do this with ease. Here's how you do it:
 
-&nbsp;  
-Let's start with some basics:
 
-- `ffmpeg` calls the FFmpeg application in the command line window, could also be the full path to the FFmpeg binary or .exe file
-- `-i` is follwed by the path to the input video
-- `-c:v` sets the video codec you want to use  
-Options include `libx264` for H.264, `libx265` for H.265/HEVC, `libvpx-vp9` for VP9, and `copy` if you want to preserve the video codec of the input video
-- `-b:v` sets the video bitrate, use a number followed by `M` to set value in Mbit/s, or `K` to set value in Kbit/s
-- `-c:a` sets the audio codec you want to use
-Options include `aac` for use in combination with H.264 and H.265/HEVC, `libvorbis` for VP9, and `copy` if you want to preserve the audio codec of the input video
-- `-b:a` sets the audio bitrate of the output video
-- `-vf` sets so called [video filters](https://trac.ffmpeg.org/wiki/FilteringGuide), which allow you to apply transformations on a video like `scale` for changing the resolution and `setdar` for setting an aspect ratio
-- `-r` sets the frame rate of the output video
-- `-pix_fmt` sets the pixel format of the output video, required for some input files and so recommended to always use and set to `yuv420p` for playback
-- `-map` allows you to specify streams inside a file
-- `-ss` seeks to the given timestamp in the format `HH:MM:SS`
-- `-t` sets the time or duration of the output
+## Set up interval shooting on your Ricoh Theta S
+This step is specific to the Theta s, but the rest of the tutorial applies to any series of 360° images
 
-&nbsp;  
-**Get video info**
-```
-ffmpeg -i input.mp4
-```
 
-&nbsp;  
-**Transcode video**
+* Once you choose a location, set up the camera on a tripod and connect to it with your smartphone, go to the shooting settings and choose interval shooting
+* This lets you set the number of images to capture and the interval between them. Unfortunately, the maximum number of images is currently 200
+so in my case when I was capturing an image every 10 seconds, I would have to reset the interval shooting roughly every 30 minutes. Based on the length of your interval,
+make sure to calculate how long the camera will shoot so you know when to come back and reset it. 
+* Another drawback with the Theta is that tripod mounts will cover the ports, making it impossible to charge the camera while shooting, so you only 
+have juice for about 1.5 hours of shooting. Which in my case was about 600 images, or 24 seconds of timelapse @ 25fps
+    * Luckily there are [solutions](https://havecamerawilltravel.com/photographer/ricoh-theta-te1-extension-adapter/) in the form of [tripod](https://www.amazon.com/dp/B01HZHM526?tag=0506-tps-20) mount 
+    [extenders](https://www.amazon.com/dp/B01HH432W4?tag=0506-tps-20)
 
-The simplest example to transcode an input video to *H.264*:
-```
-ffmpeg -i input.mp4 -c:v libx264 output.mp4
-```
+## Transfer and organize files
 
-However, a more reasonable example, which includes setting an audio codec, setting the pixel format and both a video and audio bitrate, would be:
-```
-ffmpeg -i input.mp4 -c:v libx264 -b:v 30M -pix_fmt yuv420p -c:a aac -b:a 192K output.mp4
-```
 
-To tanscode to *H.265/HEVC* instead, all we do is change `libx264` to `libx265`:
-```
-ffmpeg -i input.mp4 -c:v libx265 -b:v 15M -pix_fmt yuv420p -c:a aac -b:a 192K output.mp4
-```
+* Once you are done capturing images and transferring them to your computer, you will need to make sure they are all sequentially named so FFmpeg can handle the entire series
+* In my case, I had to delete a couple images and then rename all of them starting with Image_0001.JPG to Image_0585.JPG Make sure you have an extra '0' digit 
+in the file names so the images are ordered correctly
+* If you are on a Windows operating system, using the [Bulk Rename Utility](http://www.bulkrenameutility.co.uk/Download.php) makes this process a breeze
+* If you are on Linux (or OSX) you can use an awesome tool called mmv - [man page](http://manpages.ubuntu.com/manpages/precise/man1/mmv.1.html) or a variety of
+other command line options
 
-For *VP9* we have to change both the video *and* the audio codec, as well as the file extension of the ouput video. We also added `-threads 16` to make sure FFmpeg uses multi-threaded rendering to speed things up significantly:
-```
-ffmpeg -i input.mp4 -threads 16 -c:v libvpx-vp9 -b:v 15M -pix_fmt yuv420p -c:a libvorbis -b:a 192K output.webm
-```
+## Stitching images into a video with FFmpeg
 
-You may have noticed we also halved the video bitrate from `30M` for H.264 to `15M` for H.265/HEVC and VP9. This is because the latter ones are advanced codecs which output the same visual quality video at about half the bitrate of H.264. Sweet huh! They do take way longer to encode though and are not as widely supported as H.264 yet.
 
-&nbsp;  
-**Hardware accelerated encoding**
+* Now comes the fun part, actually spinning up FFmpeg and combining the images into a video 
+* First, if you don't have it, you need to install ffmpeg and if you are on Windows, add it to your PATH so you can call it in the command line
+    * [Install FFmpeg on Windows 10](http://www.wikihow.com/Install-FFmpeg-on-Windows)
+    * [Install FFmpeg on Windows/OSX/Ubuntu](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg)
+* Open your Terminal/PowerShell/cmd
+* Navigate into the folder with your sequentially numbered images
 
-We just saw how to encode to *H.264* using the `libx264` codec, but the latest [Zeranoe FFmpeg builds for Windows](https://ffmpeg.zeranoe.com/builds/) now support [hardware accelerated encoding](https://trac.ffmpeg.org/wiki/HWAccelIntro#NVENC) on machines with Nvidia GPUs (even older ones), which *significantly* speeds up the encoding process. You use this powerful feature by changing the `libx264` codec to `h264_nvenc`:
-```
-ffmpeg -i input.mp4 -c:v h264_nvenc output.mp4
-```
+The entire command I used looks like this:
 
-To use hardware acceleration for *H.265/HEVC*, use `hevc_nvenc` instead:
-```
-ffmpeg -i input.mp4 -c:v hevc_nvenc output.mp4
-```
+`ffmpeg -r 25 -start_number 0001 -i Image_%04d.JPG -s 3840x1920 -vcodec libx264 -b:v 10M pix_fmt yuv420p video_out.mp4`
 
-If you get any error messages, either your FFmpeg version or your GPU does not support hardware acceleration, or you are using an unsupported `-pix_fmt`. There is unfortunately no hardware acceleration support in FFmpeg for the *VP9* codec.
 
-We noticed one strange artefact when using `h264_nvenc` and `hevc_nvenc` in combination with scaling. For example, when we scaled a 4096x4096 video down to 3840x2160 pixels, the *height* of the output video showed correctly as 21**60** pixels, but the *stored_height* was 21**76** pixels for some reason, which causes issues when trying to play it back on Android 360º video players.
+Now, let's unpack what all those things mean:
 
-&nbsp;  
-**Resize video to UHD@30fps**
+- `ffmpeg` is the command that calls the actual application
+- `-r` is the parameter for setting the frame rate of your video, in my case above, 25 frames per second
+- `-start_number` is the number of the first image in your sequencem. Since my images start with Image_0001.JPG, 0001 is my start number
+- `-i` is the path to your images, but since we already navigated to the image folder, we only specify the image name
+- `Image_%04d.JPG` tells ffmpeg that the filename is `Image_` followed by four digits. If you had more than 1000 images for example with
+numbers from Image_00001 to Image_01200, you would specify `Image_%05d.JPG`
+- `-s` lets us adjust the resolution of the output video. In my case, I scaled it down from 5376x2688 to 3840x1920 while maintaining
+the equirectangular 2:1 ratio
+- `-vcodec` lets you set the video codec you want to use. In this case `libx264` for H.264
+- `-b:v` sets the video bitrate. The number is followed by either K or M Kbit/s and Mbit/s so here the bitrate is set to 10 Mbps
+- `-pix_fmt` sets the pixel formate of the video, set to yuv420p for playback
+- Finally, `video_out.mp4` is the name and format of the output video. Now just hit `enter` and watch the magic happen
 
-At the moment, the most common playback resolution for 360º video is the UHD resolution of `3840x2160` at `30` frames per second. The commands we have to add for this are:
-```
--vf scale=3840x2160,setdar=16:9 -r 30
-```
-Which results in something like this:
-```
-ffmpeg -i input.mp4 -vf scale=3840x2160,setdar=16:9 -r 30 -c:v libx265 -b:v 15M -pix_fmt yuv420p -c:a aac -b:a 192K output.mp4
-```
+#### For a more complete guide and cheatsheat to creating 360° videos with FFmpeg check out [nickkraakman's](https://gist.github.com/nickkraakman) 
+[FFmpeg Cheat Sheet for Creating 360° Video](https://gist.github.com/nickkraakman/e351f3c917ab1991b7c9339e10578049)
 
-&nbsp;  
-**Add, remove, extract or replace audio**
+## Last step - inject 360 metadata
 
-*Add* an audio stream to a video without re-encoding:
-```
-ffmpeg -i input.mp4 -i audio.aac -c copy output.mp4
-```
-However, in most cases you will have to re-encode the audio to fit your video container:
-```
-ffmpeg -i input.mp4 -i audio.wav -c:v copy -c:a aac output.mp4
-```
 
-*Remove* an audio stream from the input video using the `-an` command:
-```
-ffmpeg -i input.mp4 -c:v copy -an output.mp4
-```
+* When the video comes out of FFmpeg, it has no 360 spatial metadata, so YouTube or any other video player won't recognize it as a 360°
+equirectangular video
+* To fix this, we will use an awesome tool developed by Google - [The Spatial Media Metadata Injector](https://github.com/google/spatial-media/releases)
+* Download it from google's github repo above and [look at how to use it](https://support.google.com/jump/answer/7044297?hl=en)
+* It is extremely simple to use GUI interface. Launch the app, `open` your video, check `My video is spherical (360)` and press `Inject metadata`
+* **Done**
 
-*Extract* an audio stream from the input video using the `-vn` command:
-```
-ffmpeg -i input.mp4 -vn -c:a copy output.aac
-```
+**Now your video is ready to be uploaded to YouTube or played in 360° mode with the Windows `Movies & TV` app.**
 
-*Replace* an audio stream in a video using the `-map` command:
-```
-ffmpeg -i input.mp4 -i audio.wav -map 0:0 -map 1:0 -c:v copy -c:a aac output.mp4
-```
-You could add the `-shortest` command to force the output video to take the length of the shortest input file if the input audio file and the input video file are not exactly the same length
+Note that the Ricoh Theta desktop app will not recognize or play this as a 360° video. 
 
-&nbsp;  
-**Sequence to video**
 
-Many high-end video pipelines work with DPX, EXR or TIFF sequences. To transform these sequences into video files, the easiest way is to specify the first file in the sequence as the input and then use `-framerate` to set the input frame rate and `-r` to set the output frame rate:
-```
-ffmpeg -i input_0001.dpx -framerate 59.94 -c:v libx264 -b:v 30M -r 29.97 -an output.mp4
-```
 
-&nbsp;  
-**Stereo to mono**
 
-We can use video filters to cut the bottom half of a stereoscopic top-bottom video to turn it into a monoscopic video:
-```
-ffmpeg -i input.mp4 -vf crop=h=in_h/2:y=0 -c:a copy output.mp4
-```
 
-&nbsp;  
-**Cut a piece out of a video**
-
-Use `-ss` to set the start time in the video and `-t` to set the duration of the segment you want to cut
-```
-ffmpeg -ss 00:01:32 -i input.mp4 -c:v copy -c:a copy -t 00:00:10 output.mp4
-```
-The above command seeks to 1.32 minutes in the video, and then outputs the next 10 seconds. As you can see, `-ss` is placed *before* the `-i` command, which results in way faster (but slightly less accurate) seeking.
-
-&nbsp;  
-**Concatenate two videos**
-
-Concatenation is not possible with all video formats, but it works fine for MP4 files for example. There are [a couple of ways to concatenate video files](http://stackoverflow.com/a/11175851), but I will only describe the way that worked for me here, which requires you to create a `txt` file with the paths to the files you want to concatenate.
-
-*Only* if the files you want to concatenate have the *exact same* encoding settings can you concatenate without re-encoding:
-```
-ffmpeg -f concat -i files.txt -c copy output.mp4
-```
-In the `files.txt` file, place urls to the files you want to concatenate:
-```
-file '/path/to/video1.mp4'
-file '/path/to/video2.mp4'
-file '/path/to/video3.mp4'
-```
-You can add `-safe 0` if you are using absolute paths. If you miss some frames after concatenation, keep in mind that the concatenation happens on [I-frames](http://www.webopedia.com/TERM/I/I_frame.html), so if you don't cut at *exactly* the right frame, FFmpeg will discard all frames up to the nearest I-frame before concatenating.
