@@ -1,5 +1,7 @@
 # How to capture, stitch and publish a 360° timelapse 
 
+#### [Here is our finished video](https://www.youtube.com/watch?v=QFVkUI-o-Cc)
+
 Consumer ready 360° cameras are becoming ever more accessible and many people are experimenting with a variety of 360° content. 
 Out of the many cameras on the market the Ricoh Theta S is one of the most user-friendly, turn-key solutions with lots of built-in features. 
 However, the camera's videos are limited 1920x960 resolution and the Theta+ app only lets you create a timelapse with up to 300 or 400 images. 
@@ -75,6 +77,10 @@ equirectangular video
 **Now your video is ready to be uploaded to YouTube or played in 360° mode with the Windows `Movies & TV` app.**
 
 Note that the Ricoh Theta desktop app will not recognize or play this as a 360° video. 
+
+#### [Here is our finished video](https://www.youtube.com/watch?v=QFVkUI-o-Cc)
+
+
 
 
 
