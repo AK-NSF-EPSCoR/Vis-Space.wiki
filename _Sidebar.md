@@ -2,6 +2,7 @@
 
 ## Info
  + [[Rules|DTN Rules]]
+ + [[Storyboard Templates for Content Design|Templates]]
  + [[Screen Modes|Screen Modes]]
  + [[Hydra Tech Details|Hydra Tech Details]]
  + [[Network Details|Network Details]]
