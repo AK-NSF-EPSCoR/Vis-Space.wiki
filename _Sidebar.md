@@ -34,7 +34,7 @@
 + [[Development Space Software|Development Space Software]]
 + [[Virtual Reality Observations|Virtual Reality Observations]]
 + [[Importing/Exporting 3D Models|Importing/Exporting 3D Models]]
-+ [[Creating 360° Timelapse Videos|360_Timelapse]]
++ [[Creating 360° Timelapse Videos|360_degrees]]
 
 ***
 
