@@ -60,7 +60,7 @@ the equirectangular 2:1 ratio
 - `-pix_fmt` sets the pixel formate of the video, set to yuv420p for playback
 - Finally, `video_out.mp4` is the name and format of the output video. Now just hit `enter` and watch the magic happen
 
-#### For a more complete guide and cheatsheat to creating 360° videos with FFmpeg check out [nickkraakman's](https://gist.github.com/nickkraakman) [FFmpeg Cheat Sheet for Creating 360° Video](https://gist.github.com/nickkraakman/e351f3c917ab1991b7c9339e10578049)
+#### For a more complete guide and cheatsheet to creating 360° videos with FFmpeg check out [nickkraakman's](https://gist.github.com/nickkraakman) [FFmpeg Cheat Sheet for Creating 360° Video](https://gist.github.com/nickkraakman/e351f3c917ab1991b7c9339e10578049)
 
 ## Last step - inject 360 metadata
 
