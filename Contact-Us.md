@@ -1,5 +1,7 @@
 **Pips Veazey**
+
 Associate Project Director, Alaska EPSCoR
+
 adveazey@alaska.edu
 
 **Tomas Vrba**
