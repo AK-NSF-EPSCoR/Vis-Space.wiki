@@ -18,3 +18,6 @@
 * Includes multiple sheets with both large and small cell sizes
 
 [Click Here for Tips on Creating and Organizing your Presentation Content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Design-your-Presentation-Content)
+
+### For PowerPoint Templates see below
+[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
