@@ -4,7 +4,7 @@
 
 * **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
 * Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to turn around completely to see the content behind them
-* For this reason, we recommend keeping content on screens 1 and 7 static for most presentations. This can include items such as an agenda, names of presenters, maps, affiliations, logos, organizations, sponsors and other reference items
+* For this reason, we recommend keeping content on screens 1 and 7 not only static, but also the same from both screens for most presentations. This can include items such as an agenda, names of presenters, maps, affiliations, logos, organizations, sponsors and other reference items
 * To not overwhelm the audience, we recommend displaying new slides one or two at a time, instead of changing all screens at once. This way, people’s attention is drawn to a specific screen
 * Adding to this, as you display slides one at a time from left to right, it is less disruptive to go right to left with the next set of slides instead of traversing the room and starting from the left again
 * For showing/visualizing impact, scale, magnitude or immersion, you can start with the center screen and expand content simultaneously to left and right
