@@ -8,6 +8,12 @@
 1. If your conference is scheduled for a time outside of standard business hours, or involves a request for an extended or rural University of Alaska campus, K-12 School Access site, or a site outside the state please allow 7 days in advance for preparation.
 
 #### For setting up audio conference only:
+1. The Decision Theater Audio System is connected to a phone line which is controlled through the touch panel and via the iPad
+1. Calls can be made from either interface by opening the "Phone" menu and adding "9" as a prefix to any number outside the university
+1. To receive calls, the system's number is (907) 474-1102 
+
+#### For an audio conference Back-up
 1. The room is also equipped with a Cisco teleconference unit. To use it on its own, you do not need to schedule with OIT.
+1. Use the "9" prefix to dial outside of the university
 1. The unit's number is (907) 474-6459
 1. If you would like to use this unit in addition to your video conference, give the number to OIT during your video conference request
