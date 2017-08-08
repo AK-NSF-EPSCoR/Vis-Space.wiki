@@ -17,6 +17,9 @@ This wiki will help you use the Decision Theater North room, system, and network
 
 [**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
 
+[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+
+
 [Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
 
 [Decision Theater North Website](http://dtn.alaska.edu)
