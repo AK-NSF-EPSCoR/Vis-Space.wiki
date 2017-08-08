@@ -2,7 +2,7 @@
 
 [**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
 
-* **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
+1. **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
 1. Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to turn around completely to see the content behind them
 1. For this reason, we recommend keeping content on screens 1 and 7 not only static, but also the same from both screens for most presentations. This can include items such as an agenda, names of presenters, maps, affiliations, logos, organizations, sponsors and other reference items
 1. To not overwhelm the audience, we recommend displaying new slides one or two at a time, instead of changing all screens at once. This way, people’s attention is drawn to a specific screen
