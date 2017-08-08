@@ -1,18 +1,18 @@
 ## Operating the DTN and using keyboard shortcuts
 
 #### To find the mouse cursor:
-* Ctrl (both left and right control work)
+* <kbd>Ctrl</kbd> (both left and right control work)
 
 #### To anchor any window to always stay on top
-* Ctrl + Space
+* <kbd>Ctrl</kbd> + <kbd>Space</kbd>
 
 #### To minimize a PowerPoint/PowerShow presentation:
-* Win + D
+* <kbd>Win</kbd> + <kbd>D</kbd>
 * **To maximize it again:**
-    * Alt + Tab to the main slideshow window or Win + D again
+    * <kbd>Alt</kbd> + <kbd>Tab</kbd> to the main slideshow window or <kbd>Win</kbd> + <kbd>D</kbd> again
 
 #### To supersize the active window over all 7 screens:
-* Ctrl + Shift + M
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd>
     * Press the same combination again to downsize the window
     * For this to work Dual Monitor Tools (DMT) has to be running. If it is not, you can launch it from the Start menu. 
 
@@ -25,8 +25,6 @@ To launch this presentation across all 7 screens, you need to use PowerShow
 
     * In PowerPoint with your presentation open go to “Slide Show” > Click “Power Show” > In the first roll-down menu choose [name_of_your_presentation] <Slides> > To the right of the menu increase the number to “7” to stretch across all 7 screens > Launch Presentation
 
-#### How to embed a live interactive web page into PowerPoint?
-* In your presentation go to the “Insert” Tab > Click “Web Page” > Enter the URL or local path to your web page > “Add” > “Next” > Size the web page to 100% of your slide > Zoom the browser to 125% > “Next” > “Finish”
 
 #### To transfer a window between screens:
-* Win + Shift + Left/Right Arrow
+* <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>Left/Right Arrow</kbd>
