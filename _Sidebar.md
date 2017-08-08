@@ -11,7 +11,7 @@
  + [[Presenting Videos in DTN|Presenting Videos in DTN]]
  + [[Physical Access|Physical Access]]
  + [[Sound Control|Sound Control]]
- + [Contact Us](http://www.dtn.alaska.edu/contact)
+ + [[Contact Us|Contact Us]]
 
 ## How To
  + [[Design your Presentation Content|Design your Presentation Content]]
