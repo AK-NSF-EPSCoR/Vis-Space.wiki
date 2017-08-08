@@ -1,6 +1,8 @@
 ## Tips for organizing your presentation and displaying content:
 
 [**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+***
 
 1. **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
 1. Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to turn around completely to see the content behind them
@@ -15,5 +17,6 @@
 1. If your content is web accessible, it is easy to resize browsers and web-apps across any number of screens
 1. If you have the time and skill, you can also script custom html files to display content across any number of screens in a web browser
 1. If you opt to format the DTN presentation as 7 separate files it’s easier to repurpose the slide content into a single-screen presentation for future use in alternate venues since the dimensions remain the same. When you use a single, wide-slide format for DTN and try to repurpose the content for a single-screen presentation there is more work involved in scaling and redesigning the slides. For some presentations this is a non-issue, since they will only be presented in DTN, but for a group trying to leverage support or disseminate research findings at external meetings this becomes a challenge.
-
+***
 [**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
