@@ -6,11 +6,12 @@ adveazey@alaska.edu
 
 ***
 
-
 **Tomas Vrba**
-Decision Theater Staff and Support
-tvrba@alaska.edu
 
+Decision Theater Staff and Support
+
+tvrba@alaska.edu
+***
 **Dayne Broderson**
 Technical Services Manager, GINA
 dayne@alaska.edu
