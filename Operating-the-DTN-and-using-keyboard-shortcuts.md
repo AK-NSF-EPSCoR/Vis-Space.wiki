@@ -3,6 +3,8 @@
 #### To find the mouse cursor:
 * Ctrl (both left and right control work)
 
+#### To anchor any window to always stay on top
+* Ctrl + Space
 
 #### To minimize a PowerPoint/PowerShow presentation:
 * Win + D
