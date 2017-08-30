@@ -1,6 +1,6 @@
 ## How to Set Up a Video Conference in the Decision Theater North
 
-#### Third-party solutions
+#### Third-party solutions:
 * Apart from OIT video-conferencing described below, we also support a number of third-party applications which include:
    * Zoom
    * Google Hangouts
