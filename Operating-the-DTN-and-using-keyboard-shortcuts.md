@@ -3,8 +3,12 @@
 #### To find the mouse cursor:
 * <kbd>Ctrl</kbd> (both left and right control work)
 
+#### To transfer a window between screens:
+* <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>Left/Right Arrow</kbd>
+
 #### To anchor any window to always stay on top
 * <kbd>Ctrl</kbd> + <kbd>Space</kbd>
+    * For this to work the "Always on top" script has to be running. If it isn't, you can launch it from the start menu or the desktop
 
 #### To minimize a PowerPoint/PowerShow presentation:
 * <kbd>Win</kbd> + <kbd>D</kbd>
@@ -26,5 +30,4 @@ To launch this presentation across all 7 screens, you need to use PowerShow
     * In PowerPoint with your presentation open go to “Slide Show” > Click “Power Show” > In the first roll-down menu choose [name_of_your_presentation] <Slides> > To the right of the menu increase the number to “7” to stretch across all 7 screens > Launch Presentation
 
 
-#### To transfer a window between screens:
-* <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>Left/Right Arrow</kbd>
+
