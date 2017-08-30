@@ -6,7 +6,7 @@
    * Google Hangouts
    * Skype
    * GoTo Meeting 
-* If you have an account with any of the above service, you can use your own access in DTN
+* If you have an account with any of the above services, you can use your own access in DTN
 
 #### For scheduling a video conference through the University's system wide video conferencing network please contact OIT:
 1. To file a formal request with OIT, please go to: [The Communication & Collaboration page](http://www.alaska.edu/oit/servicecatalog/#id=145)
