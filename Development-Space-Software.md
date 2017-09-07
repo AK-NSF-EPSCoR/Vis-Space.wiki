@@ -1,4 +1,3 @@
-# Tweedledum
 ### Modeling / Software Development
 * Unity
 * Blender
@@ -8,10 +7,7 @@
 * Steam
 * Chromium
 * Ricoh Theta desktop app
- 
 
-# Flippers
-(To be added)
 
 # DTN - Steam Software
 ### Educational
