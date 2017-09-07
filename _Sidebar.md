@@ -14,6 +14,7 @@
  + [[Contact Us|Contact Us]]
 
 ## How To
+ + [[Control the touch panel|Touch_panel]]
  + [[Design your Presentation Content|Design your Presentation Content]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
