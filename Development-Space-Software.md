@@ -1,4 +1,4 @@
-## Viewing 360° Photos and video
+## Viewing 360° Photos and Videos
 * To view 360° photos and videos on either of the two VR capable computers in the dev space:
     * Log into Windows
     * Launch Steam and log in with the uaf_dtn credentials
