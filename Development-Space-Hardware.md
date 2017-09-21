@@ -15,7 +15,7 @@ The DTN Development Space has four powerful computers. One is a mobile Decision 
 * Storage - 931GB Samsung SSD 850 EVO 1TB (SSD)
 * Audio - NVIDIA High Definition Audio
 
-### Mobile Decision Theater Station - "Worm"
+### Mobile Decision Theater Station - "Wyrm"
 * Windows 10 Enterprise Workstation
     * Ask for access to the primary login
 * CPU - (12x) Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz 2.40 GHz
