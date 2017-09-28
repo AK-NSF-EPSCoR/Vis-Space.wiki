@@ -18,6 +18,7 @@
  + [[Design your Presentation Content|Design your Presentation Content]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
+ + [[Share Screen Content During a Video Conference|Screen Share]]
  + [[Login to DTN Account|Login to DTN account]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
