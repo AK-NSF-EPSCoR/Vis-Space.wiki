@@ -8,7 +8,7 @@ adveazey@alaska.edu
 
 **Tomas Vrba**
 
-Decision Theater Staff and Support
+Graduate Student DTN Staff and Support
 
 tvrba@alaska.edu
 
@@ -29,6 +29,10 @@ uaf-dtn@alaska.edu
 **DTN Room 010 Phone Number for audio conferencing**
 
 (907) 474-1102
+
+**Secondary Audio Conference Cisco Unit**
+
+(907) 474-6459
 
 ***
 
