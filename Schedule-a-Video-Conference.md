@@ -3,7 +3,7 @@
 #### Third-party solutions:
 * Apart from OIT video-conferencing described below, we also support a number of third-party applications which include:
    * Zoom
-   * Google Hangouts
+   * Google Hangouts + Google Meet
    * Skype
    * GoTo Meeting 
 * If you have an account with any of the above services, you can use your own access in DTN
