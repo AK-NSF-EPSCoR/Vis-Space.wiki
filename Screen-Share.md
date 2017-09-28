@@ -6,6 +6,7 @@
     * This will update your presentation or screen content as you advance the slides/update the content
 * When you only share "A window" for some reason that doesn't update the content as it changes. Please avoid this option
 
+### Visual Guide:
 ![Google Meet Visual Instructions](https://raw.githubusercontent.com/AK-NSF-EPSCoR/decision-theater-north/master/Files_for_Wiki/GoogleMeet_Hangouts_ContentSharing.png)
 
 * This option is only suitable for sharing the content of one screen at a time. 
