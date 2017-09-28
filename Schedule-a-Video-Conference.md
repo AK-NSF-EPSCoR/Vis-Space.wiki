@@ -12,7 +12,7 @@
 * Google Meet allows you to set up a meeting room ahead of time and provide participants with a link, allowing asynchronous calls
 * Google Meet is currently only available by request from OIT on your alaska.edu as it is in the experimental stage within UA's G suite
 * We have access to Google Meet on our accounts, including the uaf-dtn@alaska.edu DTN account and are happy to schedule a Google Meet conference for you 
-* Please go here to learn how to [share screen content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Screen-Share)
+* Please go [here to learn how to share screen content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Screen-Share)
 
 ***
 
