@@ -1,6 +1,7 @@
 ## How do I turn the screens on and off?
 
 To turn the screens on and off, touch the power button on the touch panel behind the podium.
+Or use the iPad which mirrors the touch panel.
 
 ## How do I turn the computer on?
 
