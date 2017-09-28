@@ -3,6 +3,8 @@
 ![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
 This wiki will help you use the Decision Theater North room, system, and network. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities of DTN. This is how we do things at DTN!
 
+***
+
 ### Decision Theater North immersive seven-screen environment is ideal for:
 * Presenting data and visualization rich content
 * Interactive workshops and table-top exercises
@@ -12,6 +14,8 @@ This wiki will help you use the Decision Theater North room, system, and network
 * Displaying models and time series data 
 * Displaying geo-spatial data with arcGIS or QGIS
 * Google Earth data, custom KML and KMZ files and immersive fly-overs 
+
+***
 
 [Click Here for Tips on Creating and Organizing your Presentation Content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Design-your-Presentation-Content)
 
