@@ -28,20 +28,16 @@ The bottom right USB port is marked as reserved for the Raspberry Pi itself. Thi
 
 * Second, if the VirtualHere client is running on Hydra, but not connecting to the "Raspberry Hub" you will need to make sure the server is running on the Raspberry Pi Hub. 
 * Touch the little 7" touchscreen on the podium to activate the Raspberry Pi interface (If it doesn't turn on, make sure it's powered with a microUSB cord connected to the top of the device). 
-* The simplest way to make sure the server is running is to simply double click (with your finger) the "RunUSBHub.sh" script icon on the desktop
+* The simplest way to make sure the server is running is to simply double click (with your finger) the "ChechkIfUSBServerRunning.sh" script icon on the desktop
     * The touchscreen can be a little finicky when running and opening files, so make sure to keep clicking it until a new window pops up
     * When the window prompt pops up, simply press "Execute"
-    * The server should now be running
-
-##### If you actually want to check the server process is running, follow the steps below:
-* First, there is a USB keyboard inside the podium, with the USB receiver in the keyboard battery compartment. Connect this keyboard to the bottom right USB port on the Pi, marked as reserved.
-* Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> to launch the Terminal window
-* Type in `ps -ef | grep vh` and press <kbd>Enter</kbd>
-* If the USB server is running, you should receive the following output that the process `vhusbdarmpi3` is running
+    * If the USB server is running, you should receive the following output that the process `vhusbdarmpi3` is running
     ![Pi_process_output](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/Pi_Output.png)
-* If the server is not running, you have two options:
-    * You can either reboot the Raspberry Pi so the server auto-starts, and after reboot, repeat the above process to make sure it's running
+* If the server is not running, you have three options:
+    * The easiest thing is to double-tap the "RunUSBHub.sh" script on the Desktop and and press "Execute" once the prompt shows
+    * You can also reboot the Raspberry Pi so the server auto-starts
     * Or, type `sudo /usr/bin/vhusbdarmpi3` into a terminal window to launch the server manually
+    * After going through any of the above three options, repeat step one using "ChechkIfUSBServerRunning.sh" to check if the server is running
 
 ***
     
