@@ -11,5 +11,7 @@
 * This theme contains custom guides to visually separate your content into 7 screens. To enable these in PowerPoint go to the "View" Tab and check "Guides"
     * Your content will snap to the guides
     * An alternative is to create a table with one row and seven columns and stretch it yourself across the entire slide
-* Transparent logos for DTN, EPSCoR, GINA, UAF and NSF are available in one of the master slides if you would like to use them. To access this slide, go to Insert > New Slide > Logo
+* Transparent logos for DTN, EPSCoR, GINA, UAF and NSF are available in one of the master slides if you would like to use them. To access this slide, go to **Insert > New Slide > Logo**
+* If you'd like to save this theme to use in PowerPoint in the future, you can do so by going to: **View > Slide Master > Themes > Save Current Theme**
+    * Now when you go to create a new presentation in PP in **File > New** you will have a new "Custom" tab where the "DTN" Theme will live
 * Light on dark themes work better in DTN, that's why our default color is black. Other dark colors work well too. You can easily change the background color yourself in PowerPoint
