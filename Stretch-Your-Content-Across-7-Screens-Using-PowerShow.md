@@ -9,12 +9,13 @@
 * Before launching your presentation, you can click "save" to create a custom .pss file to launch your content in the future
 * "Launch Presentation"
 
-#### Creating a custom PowerPoint slide for 7 screens 
-* When designing a new presentation:
-    * Go to the “Design” Tab > Click “Slide Size” > “Custom Slide Size” > **Set Width to 56 inches and Height to 4.5 inches**
-    * This will resize the presentation slides into one long skinny slide that can be stretched across all 7 screens
-    * You can insert lines 8 inches apart as guide to where the screens are
-    * Use this slide as a template for your presentation
+### Creating a custom PowerPoint slide for 7 screens 
+* Before starting from scratch, we recommend you use our custom PowerPoint theme built for DTN in the PowerPoint slide master: [**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+* To create on from scratch:
+* Go to the “Design” Tab > Click “Slide Size” > “Custom Slide Size” > **Set Width to 56 inches and Height to 4.5 inches !!!**
+* This will resize the presentation slides into one long skinny slide that can be stretched across all 7 screens
+* You can insert lines 8 inches apart as guide to where the screens are or create a table with one row and seven columns stretched across this entire slide
+* Use this slide as a template for your presentation
 
 
 
