@@ -6,18 +6,5 @@
 * This will allow us to duplicate the content without any loss
 
 ***
-## Templates with logos and black and white background presets
-* [7-screen template with logos](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate%2BLogos_7Screen.pptx)
-* [6-screen template with logos](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate%2BLogos_6Screen.pptx)
-* [5-screen template with logos](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate%2BLogos_5Screen.pptx)
-* [4-screen template with logos](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate%2BLogos_4Screen.pptx)
-* [3-screen template with logos](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate%2BLogos_3Screen.pptx)
-
-***
-## Blank Templates with black and white background presets
-* [7-Screen Blank template](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate_Blank_7Screen.pptx)
-* [6-Screen Blank template](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate_Blank_6Screen.pptx)
-* [5-Screen Blank template](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate_Blank_5Screen.pptx)
-* [4-Screen Blank template](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate_Blank_4Screen.pptx)
-* [3-Screen Blank template](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_PresentationTemplate_Blank_3Screen.pptx)
-
+## Custom DTN Theme for 7 Screens
+* [Custom DTN.thmx PowerPoint Theme](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/DTN_Presentation_Theme.thmx)
