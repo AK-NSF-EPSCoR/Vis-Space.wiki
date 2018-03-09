@@ -15,8 +15,8 @@
 
 ## How To
 
- + [[Design your Presentation Content|Design your Presentation Content]]
- + [[Stretch PowerPoint over 7 screens using PowerShow | Stretch PowerPoint over 7 screens using PowerShow]]
+ + [[Design your Presentation Content | Design your Presentation Content]]
+ + [[Stretch Your Content Across 7 Screens Using PowerShow | Stretch Your Content Across 7 Screens Using PowerShow]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
  + [[Share Screen Content During a Video Conference|Screen Share]]
