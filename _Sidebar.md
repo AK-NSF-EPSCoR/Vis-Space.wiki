@@ -16,6 +16,7 @@
 ## How To
 
  + [[Design your Presentation Content|Design your Presentation Content]]
+ + [[Stretch PowerPoint over 7 screens using PowerShow | Stretch PowerPoint over 7 screens using PowerShow]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
  + [[Share Screen Content During a Video Conference|Screen Share]]
@@ -24,7 +25,7 @@
  + [[Turn the System On and Off|Turning the System On and Off]]
  + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
  + [[Use Keyboard Shortcuts|Operating the DTN and using keyboard shortcuts]]
- + [[Stretch PowerPoint over 7 screens using PowerShow | Stretch PowerPoint over 7 screens using PowerShow]]
+
 
 ## Troubleshooting
  + [[Video Conferencing|Video Conferencing]]
