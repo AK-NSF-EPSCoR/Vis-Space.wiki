@@ -19,7 +19,7 @@
  + [[Stretch Your Content Across 7 Screens Using PowerShow | Stretch Your Content Across 7 Screens Using PowerShow]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
- + [[Share Screen Content During a Video Conference|Screen Share]]
+ + [[Share Screen Content During a Video Conference|Screen Sharing During a Video Conference]]
  + [[Login to DTN Account|Login to DTN account]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
