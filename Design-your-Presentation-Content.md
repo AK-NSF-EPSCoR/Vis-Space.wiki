@@ -1,24 +1,23 @@
-## Tips for organizing your presentation and displaying content:
+# Tips for organizing your presentation and displaying content:
 
-[**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+## Templates
+* [Download Storyboard Templates](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+* [Download PowerPoint Templates](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
 
-[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
-***
-
-1. **Developing content for seven screens can be time-consuming. Don't leave it to the last minute!**
-1. Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to turn around completely to see the content behind them
-1. For this reason, we recommend keeping content on screens 1 and 7 not only static, but also the same from both screens for most presentations. This can include items such as an agenda, names of presenters, maps, affiliations, logos, organizations, sponsors and other reference items
-    * We also highly encourage this for technical reasons, especially in the case you are bringing in a remote participant via a third party application such as Google Hangouts, Skype or Zoom. See explanation in [PowerPoint Templates](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
-1. To not overwhelm the audience, we recommend displaying new slides one or two at a time, instead of changing all screens at once. This way, people’s attention is drawn to a specific screen
-1. Adding to this, as you display slides one at a time from left to right, it is less disruptive to go right to left with the next set of slides instead of traversing the room and starting from the left again
-1. For showing/visualizing impact, scale, magnitude or immersion, you can start with the center screen and expand content simultaneously to left and right
-1. For synthesis/conclusion, you can start displaying content at the edges and bring it into the middle
-1. For collaboration, we recommend using a shared google document or spreadsheet which can be displayed on any screen while accessed and edited from any number of individual laptops 
-1. SAGE2 in DTN can be used for screen and content sharing and wireless manipulation from a laptop
-1. If your content is web accessible, it is easy to resize browsers and web-apps across any number of screens
-1. If you have the time and skill, you can also script custom html files to display content across any number of screens in a web browser
-1. If you opt to format the DTN presentation as 7 separate files it’s easier to repurpose the slide content into a single-screen presentation for future use in alternate venues since the dimensions remain the same. When you use a single, wide-slide format for DTN and try to repurpose the content for a single-screen presentation there is more work involved in scaling and redesigning the slides. For some presentations this is a non-issue, since they will only be presented in DTN, but for a group trying to leverage support or disseminate research findings at external meetings this becomes a challenge.
-***
-[**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
-
-[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+## Advice
+1. **Don't leave your presentation to the last minute!** Developing content for seven screens can be very time-consuming.
+1. For text heavy presentations, **we strongly recommend keeping the content on screens 1 and 7 mostly static and identical to each other.**
+    * Screens 1 and 7 on the far left and right edges can be difficult to see for people at the ends of tables who have to completely turn around to see the content behind them.
+    * As such, we advise presenters to **use those screens for things like an agenda, the names of presenters, affiliated organizations, logos, and other reference items** that rarely change from slide to slide.
+    * We also highly encourage this for technical reasons, especially if you are bringing in a remote participant through video conferencing. See explanation in [PowerPoint Templates](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates#advice-for-using-a-7-screen-template).
+1. To avoid overwhelming the audience, **use animations to only display 1 or 2 new screens at a time.**
+    * This draws the audience's attention to your current point without immediately distracting them from it with additional content.
+    * Additionally, **if you're displaying screens in one direction, say from left to right, it's a good idea to reverse that direction in the next slide** so you don't have to stop presenting to walk all the way across the room.
+    * For showing/visualizing impact, scale, magnitude, or immersion, **start with the center screen and expand content simultaneously to left and right.**
+    * For synthesis/conclusion, **start displaying content at the edges and bring it into the middle**
+    * Experiment with all of the above to achieve your desired impact.
+1. For collaboration, **we recommend using shared Google documents** which can be displayed on any screens while being edited from any number of individual laptops.
+1. **For a collaborative shared environment accessible from individual laptops, we recommend using SAGE2**
+    * SAGE2 can be used for live content sharing and wireless manipulation from a laptop.
+    * Ask DTN staff for a full introduction to SAGE2 or take a look at [Using SAGE2](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Use-SAGE2).
+1. If you have the time and skill, you can also build web pages using web technologies that can display your interactive content across any number of screens in a web browser window.
