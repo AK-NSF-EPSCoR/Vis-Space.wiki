@@ -3,8 +3,8 @@ OfficeOne PowerShow is a Microsoft Office add-on that enables multi-screen Power
 # Troubleshooting Powershow
 
 * <b>Problem</b>: The screens are arranged correctly in Windows but out of order in PowerShow.
-  * <b>Solution</b>: Re-arrange your monitor layout in PowerShow or restart the computer until it works.
-  * <b>Reason</b>: PowerShow's ordering of monitors ignores Windows' screen ordering in favor of its own understanding of how the screens are laid out, which is based on detection order. As far as we're aware there's no way to change this in PowerShow, meaning the only way to change that ordering is to restart the machine and hope the screens are in the right order this time. If you don't have time for that, just redo the ordering of your PowerPoints in PowerShow so they show up in the right places on the actual screens.
+  * <b>Solution</b>: Use the 7 screen wide slide format.
+  * <b>Reason</b>: PowerShow's ordering of monitors ignores Windows' screen ordering in favor of its own understanding of how the screens are laid out, which we don't fully understand. As far as we're aware there's no way to change this in PowerShow, which is why we prefer you use the 7 screen wide slide format, which circumvents this issue.
 * <b>Problem</b>: PowerShow lags when you change slides.
   * <b>Solution</b>: Move to the next slide and back. If that doesn't work, we've got nothing.
-  * <b>Reason</b>: PowerShow weirdness. There's no specific reason that we can ascertain, but it seems to happen more often on slides with a lot of images.
+  * <b>Reason</b>: There's no specific reason that we can ascertain, but it seems to happen more often on slides with a lot of images and other media.
