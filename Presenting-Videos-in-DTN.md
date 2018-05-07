@@ -6,7 +6,7 @@ Most video encoders (including all the ones recommended below) do not support ex
 
 ## PowerPoint & Supported Formats
 
-While we do have VLC in the DTN, at time of writing we have not confirmed whether we can use VLC in conjunction with Microsoft PowerPoint. This means that if you want to use a Microsoft PowerPoint presentation in the Decision Theater, you must choose a format that works with Microsoft PowerPoint without plugins. **Microsoft has a list of supported video formats in PowerPoint 2013 and 2016 here:** [Microsoft PowerPoint Supported Video Formats](https://support.office.com/en-us/article/Video-and-audio-file-formats-supported-in-PowerPoint-d8b12450-26db-4c7b-a5c1-593d3418fb59).
+While we do have VLC in the DTN, at time of writing we have not confirmed whether we can use VLC in conjunction with Microsoft PowerPoint. This means that if you want to use a Microsoft PowerPoint presentation in DTN, you must choose a format that works with Microsoft PowerPoint without plugins. **Microsoft has a list of supported video formats in PowerPoint 2013 and 2016 here:** [Microsoft PowerPoint Supported Video Formats](https://support.office.com/en-us/article/Video-and-audio-file-formats-supported-in-PowerPoint-d8b12450-26db-4c7b-a5c1-593d3418fb59).
 
 ### Known Quirks
 
