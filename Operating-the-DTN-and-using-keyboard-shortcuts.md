@@ -6,6 +6,12 @@
 #### To transfer a window between screens:
 * <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>Left/Right Arrow</kbd>
 
+#### To open the Windows 10 Wokspaces/Desktop Selection
+* <kbd>Win</kbd> + <kbd>Tab</kbd>
+
+#### To switch between active Workspaces/Desktops
+* <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>Left/Right Arrow</kbd>
+
 #### To anchor any window to always stay on top
 * <kbd>Ctrl</kbd> + <kbd>Space</kbd>
     * For this to work the "Always on top" script has to be running. If it isn't, you can launch it from the start menu or the desktop
