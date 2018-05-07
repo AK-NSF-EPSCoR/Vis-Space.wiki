@@ -1,4 +1,4 @@
-## How to Set Up a Video Conference in the Decision Theater North
+## How to Set Up a Video Conference in DTN
 
 #### Third-party solutions:
 * Apart from OIT video-conferencing described below, we also support a number of third-party applications which include:
@@ -10,7 +10,7 @@
 
 ##### Currently, we recommend using Google Meet
 * Google Meet allows you to set up a meeting room ahead of time and provide participants with a link, allowing asynchronous calls
-* Please go [here to learn how to share screen content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Screen-Share)
+* Please go [here to learn how to share screen content](https://github.com/AK-NSF-EPSCoR/DTN/wiki/Screen-Share)
 
 ***
 
@@ -24,7 +24,7 @@
 ***
 
 #### For setting up audio conference only:
-1. The Decision Theater Audio System is connected to a phone line which is controlled through the touch panel and via the iPad
+1. The DTN Audio System is connected to a phone line which is controlled through the touch panel and via the iPad
 1. Calls can be made from either interface by opening the "Phone" menu and adding "9" as a prefix to any number outside the university
 1. To receive calls, the system's number is (907) 474-1102 
 
