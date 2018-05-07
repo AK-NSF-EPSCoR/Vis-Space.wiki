@@ -1,7 +1,7 @@
 # Storyboard Template Downloads
 
 ### Template Example Image
-![](https://github.com/AK-NSF-EPSCoR/decision-theater-north/blob/master/DTN_Documentation/Template.png)
+![](https://raw.githubusercontent.com/AK-NSF-EPSCoR/DTN/master/DTN_Documentation/ExampleTemplate.png)
 
 ## File Downloads
 
