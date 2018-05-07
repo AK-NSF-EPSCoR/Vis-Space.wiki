@@ -1,13 +1,14 @@
-The DTN Development Space has four powerful computers. One is a mobile Decision Theater setup with seven smaller screens. Two are workstations equipped to run virtual reality systems. The fourth is a Microsoft Surface Studio.
+The DTN Development Space has four powerful computers. One is a mobile DTN setup with seven smaller screens. Two are workstations equipped to run virtual reality systems. The fourth is a Microsoft Surface Studio.
 
 ## Hardware Specifications
 
 ### Virtual Reality Systems "Flippers" and "Tweedledum"
 
-* Dual Boot workstations with Windows 10 and Ubuntu 16.10
+* Dual Boot workstations with Windows 10 and Ubuntu 18.04
     * Log into Windows using your UA account
     * Ask for access to the Linux system
     * Make sure the HTC Vive HDMI cord is unplugged to access the boot loader
+    * By default, the workstations will boot into Windows
 * CPU - Intel Core i7 6700K @ 4.00GHz Skylake 14nm Technology
 * RAM - 16.0GB Dual-Channel Unknown @ 1202MHz (17-17-17-39)
 * Motherboard - ASUSTeK COMPUTER INC. Z170-A (LGA1151)	
@@ -15,7 +16,7 @@ The DTN Development Space has four powerful computers. One is a mobile Decision 
 * Storage - 931GB Samsung SSD 850 EVO 1TB (SSD)
 * Audio - NVIDIA High Definition Audio
 
-### Mobile Decision Theater Station - "Wyrm"
+### Mobile DTN Station - "Wyrm"
 * Windows 10 Enterprise Workstation
     * Ask for access to the primary login
 * CPU - (12x) Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz 2.40 GHz
