@@ -4,4 +4,4 @@
 
 * <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Del</kbd> to open the login view.
 * Username: `.\dtn`
-* Password: The Decision Theater login password.
+* Password: DTN login password.
