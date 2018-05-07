@@ -14,15 +14,7 @@ tvrba@alaska.edu
 
 ***
 
-**Dayne Broderson**
-
-Technical Services Manager, GINA
-
-dayne@alaska.edu
-
-***
-
-**Decision Theater Email:**
+**DTN Email:**
 
 uaf-dtn@alaska.edu
 
