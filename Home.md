@@ -5,7 +5,7 @@ This wiki will help you use the Decision Theater North room, system, and network
 
 ***
 
-### Decision Theater North immersive seven-screen environment is ideal for:
+### DTN immersive seven-screen environment is ideal for:
 * Presenting data and visualization rich content
 * Interactive workshops and table-top exercises
 * Video-conferencing and remote collaboration
@@ -26,6 +26,6 @@ This wiki will help you use the Decision Theater North room, system, and network
 
 [Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
 
-[Decision Theater North Website](http://dtn.alaska.edu)
+[DTN Website](http://dtn.alaska.edu)
 
 Want to reserve the DTN? [Contact Us!]()
