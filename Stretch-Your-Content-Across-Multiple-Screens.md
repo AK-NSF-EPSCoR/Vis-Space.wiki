@@ -1,13 +1,13 @@
-## Stretching PowerPoint over 7 screens using PowerShow
+## How to Stretch PowerPoint over any number of screens 
 
-### Launching PowerPoint content across all 7 screens
-* To launch your presentation, you currently need to use a PP plug-in called PowerShow
+This guide walks you through using our Multi-Screen Presenter PowerPoint plugin to stretch your PowerPoint presentation across the number of screens you need.
+
+### Launching PowerPoint content across multiple screens
 * In PowerPoint with your presentation open go to “Slide Show” 
-* Click “Power Show”
-* In the first roll-down menu choose [name_of_your_presentation] <Slides> 
-* To the right of the menu increase the number to “7” to stretch across all 7 screens 
-* Before launching your presentation, you can click "save" to create a custom .pss file to launch your content in the future
-* "Launch Presentation"
+* In the "Monitors" section make sure Monitor is set to "Primary" and the "Use Presenter View" box is unchecked
+* From the dropdown menu in the "Multi-Screen Presenter" section, select how many screens you would like to display your content across. This will depend on your presentation design. 
+    * If your presentation is designed for fewer than seven screens, you can still choose "7" and your presentation will be automatically centered and unused screens will remain black. 
+* Press either the "From Beginning" or "From Current Slide" button to launch your presentation
 
 ### Creating a custom PowerPoint slide for 7 screens 
 * Before starting from scratch, we recommend you use our custom PowerPoint theme built for DTN in the PowerPoint slide master: [**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
