@@ -4,6 +4,7 @@
  + [[Rules|DTN Rules]]
  + [[Storyboard Templates for Content Design|Templates]]
  + [[PowerPoint Templates|PowerPoint Templates]]
+ + [[Control Secondary Screens using Matrix Mode|Secondary Screen Control]]
  + [[Hydra Tech Details|Hydra Tech Details]]
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
