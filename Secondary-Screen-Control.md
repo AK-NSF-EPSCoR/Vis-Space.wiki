@@ -8,6 +8,7 @@ There are a total of 10 screens in DTN. The main seven arranged in an arc in the
 
 ![DTN Screens](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Presentation%20Setup%20Checklist.png) 
 
+***
 
 ### In order to display additional content or a remote video-conference participant through 3rd party software on the additional three screens, follow these steps:
 
@@ -23,6 +24,8 @@ There are a total of 10 screens in DTN. The main seven arranged in an arc in the
 
 ![Secondary Screen Setup](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Presentation%20Setup%20Checklist2.png)
 
+***
+
 ### Scheme for using MS Surface Studio to remotely control Hydra and hiding the controller’s actions. 
 
 Using a similar duplication scheme as above, we can hide Hydra’s desktop and only have it be visible on the Surface Studio. This way, we can remotely control what is displayed on the main seven screens (such as pre-configured set of content and desktops) without the audience seeing what goes on behind the scenes. 
@@ -35,3 +38,5 @@ Using a similar duplication scheme as above, we can hide Hydra’s desktop and o
 #### Visually, this scheme looks like this:
 
 ![Remote Control Scheme](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Presentation%20Setup%20Checklist3.png)
+
+***
