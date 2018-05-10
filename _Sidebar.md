@@ -16,7 +16,7 @@
 ## How To
 
  + [[Design your Presentation Content | Design your Presentation Content]]
- + [[Stretch Your Content Across 7 Screens| Stretch Your Content Across 7 Screens]]
+ + [[Stretch Your Content Across Multiple Screens| Stretch Your Content Across Multiple Screens]]
  + [[Control Secondary Screens using Matrix Mode|Secondary Screen Control]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
