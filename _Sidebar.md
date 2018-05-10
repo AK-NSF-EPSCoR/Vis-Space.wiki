@@ -4,7 +4,6 @@
  + [[Rules|DTN Rules]]
  + [[Storyboard Templates for Content Design|Templates]]
  + [[PowerPoint Templates|PowerPoint Templates]]
- + [[Control Secondary Screens using Matrix Mode|Secondary Screen Control]]
  + [[Hydra Tech Details|Hydra Tech Details]]
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
@@ -18,6 +17,7 @@
 
  + [[Design your Presentation Content | Design your Presentation Content]]
  + [[Stretch Your Content Across 7 Screens Using PowerShow | Stretch Your Content Across 7 Screens Using PowerShow]]
+ + [[Control Secondary Screens using Matrix Mode|Secondary Screen Control]]
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
  + [[Share Screen Content During a Video Conference|Screen Sharing During a Video Conference]]
