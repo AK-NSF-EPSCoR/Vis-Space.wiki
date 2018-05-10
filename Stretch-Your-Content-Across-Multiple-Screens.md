@@ -3,7 +3,7 @@
 This guide walks you through using our Multi-Screen Presenter PowerPoint plugin to stretch your PowerPoint presentation across the number of screens you need.
 
 ### Launching PowerPoint content across multiple screens
-* In PowerPoint with your presentation open go to “Slide Show” 
+* In PowerPoint with your presentation open, go to “Slide Show” 
 * In the "Monitors" section make sure Monitor is set to "Primary" and the "Use Presenter View" box is unchecked
 * From the dropdown menu in the "Multi-Screen Presenter" section, select how many screens you would like to display your content across. This will depend on your presentation design. 
     * If your presentation is designed for fewer than seven screens, you can still choose "7" and your presentation will be automatically centered and unused screens will remain black. 
