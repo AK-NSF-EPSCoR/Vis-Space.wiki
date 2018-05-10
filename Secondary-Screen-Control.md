@@ -1,10 +1,10 @@
 # How To Control Secondary Screens using Matrix Mode
 
-This guide will walk you through using Matrix Mode and other tools to duplicate content and control DTN's secondary screens 
+This guide will walk you through using Matrix Mode and other tools to duplicate content and control DTN's secondary screens. Matrix Mode is accessed through an admin interface and is only accessible to DTN staff. Please ask for technical assistance to set up the following schemes.
 
 ***
 
-There are a total of 10 screens in DTN. The main seven arranged in an arc in the front are directly accessible to Hydra (the main DTN computer) and can be controlled from Windows. The other three screens (Front TV [8], Back Left and Back Right TVs) are part of OIT Smart Classroom setup and can be used for video conferences. We have direct control over them through the Extron touch control Admin panel and the AV switch (aka The matrix). Ask DTN staff for technical assistance or introduction to accessing and controlling the matrix admin panel. There is also a Microsoft Surface Studio on the podium in the back left corner which can be used to remotely control Hydra. 
+There are a total of 10 screens in DTN. The main seven arranged in an arc in the front are directly accessible to Hydra (the main DTN computer) and can be controlled from Windows. The other three screens (Front TV [8], Back Left and Back Right TVs) are part of OIT Smart Classroom setup and can be used for video conferences. We have direct control over them through the Extron touch control Admin panel and the AV switch (aka The matrix). There is also a Microsoft Surface Studio on the podium in the back left corner which can be used to remotely control Hydra. 
 
 ![DTN Screens](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Presentation%20Setup%20Checklist.png) 
 
