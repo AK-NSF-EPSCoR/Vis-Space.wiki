@@ -1,5 +1,5 @@
 # SAGE2 - Scalable Amplified Group Environment
-## 
+## Connect to SAGE2 via this address: https://hydra.dtn.alaska.edu:9090
 
 ### www.sage2.sagecommons.org
 
@@ -15,14 +15,13 @@
 * Once SAGE launches, it will play a short tune and a grey canvas will appear across all the screens. This can be minimized and manipulated as any other application and window. So even with SAGE running, you can still run other programs on the computer such as web browsers, videos, or presentations. Use ALT+TAB to cycle between them.
 
 ## To access and manipulate SAGE from your laptop:
-* You have to be logged into the `DTN` wifi network. 
-    * Ask for the password
+* You have to be connected to a UAF network, preferably "DTN" if you're in DTN
 * On your laptop, open Google Chrome (Other browsers are discouraged, Chrome works the best)
-* In your web address bar type the following IP address: <kbd>10.25.192.43:9292</kbd>
+* In your web address bar type the following address _exactly_: <kbd>https://hydra.dtn.alaska.edu:9090</kbd>
 * You will get a warning saying “Your connection is not private”
     * This is ok, as you are on a private network. If SAGE moves to another network in the future, the connection will be secured.
 * To continue, click `Advanced` on the bottom left of the window
-* And then click `Proceed to 10.25.192.43 (unsafe)`
+* And then click `Proceed to hydra.dtn.alaska.edu (unsafe)`
 
 ## You are now in the SAGE2 interface, here is what you can do:
 * Across the top of your window, you will see the seven screens as little rectangles
