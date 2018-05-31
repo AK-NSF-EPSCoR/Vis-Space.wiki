@@ -1,4 +1,5 @@
 # SAGE2 - Scalable Amplified Group Environment
+## 
 
 ### www.sage2.sagecommons.org
 
@@ -17,11 +18,11 @@
 * You have to be logged into the `DTN` wifi network. 
     * Ask for the password
 * On your laptop, open Google Chrome (Other browsers are discouraged, Chrome works the best)
-* In your web address bar type the following IP address: <kbd>172.20.157.165</kbd>
+* In your web address bar type the following IP address: <kbd>10.25.192.43:9292</kbd>
 * You will get a warning saying “Your connection is not private”
     * This is ok, as you are on a private network. If SAGE moves to another network in the future, the connection will be secured.
 * To continue, click `Advanced` on the bottom left of the window
-* And then click `Proceed to 172.20.157.165 (unsafe)`
+* And then click `Proceed to 10.25.192.43 (unsafe)`
 
 ## You are now in the SAGE2 interface, here is what you can do:
 * Across the top of your window, you will see the seven screens as little rectangles
