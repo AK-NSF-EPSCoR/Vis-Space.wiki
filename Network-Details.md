@@ -1,13 +1,21 @@
 # Network Details
 
-### Production:
+### Production - Hydra:
 
-IP: 172.20.157.253
+IP: 10.25.192.43
+DNS: hydra.dtn.alaska.edu
 
-MAC: 0C:C4:7A:4B:12:60
+### Development Space - Wyrm:
 
-### Dev:
+IP: 10.25.192.44
+DNS: wyrm.dtn.alaska.edu  
 
-IP: 172.20.157.241 (may change when a new switch is deployed)
+### Proxmox Server
 
-MAC: A0:36:9F:68:FD:56
+IP: 10.25.192.45
+DNS: vhost-1.dtn.alaska.edu    
+
+### Windows 2016 Fileshare server
+
+IP: 10.25.192.46
+DNS: storage.dtn.alaska.edu    
