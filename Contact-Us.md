@@ -6,6 +6,14 @@ adveazey@alaska.edu
 
 ***
 
+Tania Clucas
+
+Education, Outreach and Diversity Manager
+
+thclucas@alaska.edu
+
+***
+
 **Tomas Vrba**
 
 Graduate Student DTN Staff and Support
