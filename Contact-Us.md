@@ -6,7 +6,7 @@ adveazey@alaska.edu
 
 ***
 
-Tania Clucas
+**Tania Clucas**
 
 Education, Outreach and Diversity Manager
 
