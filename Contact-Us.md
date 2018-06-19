@@ -14,11 +14,11 @@ thclucas@alaska.edu
 
 ***
 
-**Tomas Vrba**
+**Bobby Signor**
 
-Graduate Student DTN Staff and Support
+DTN Staff and Technical Support
 
-tvrba@alaska.edu
+rdsignor@alaska.edu
 
 ***
 
