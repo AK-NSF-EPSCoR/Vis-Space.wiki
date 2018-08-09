@@ -15,7 +15,7 @@ DNS: wyrm.dtn.alaska.edu
 IP: 10.25.192.45
 DNS: vhost-1.dtn.alaska.edu    
 
-### Windows 2016 Fileshare server
+### Windows File Server
 
 IP: 10.25.192.46
 DNS: storage.dtn.alaska.edu    
