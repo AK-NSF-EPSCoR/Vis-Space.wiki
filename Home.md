@@ -1,6 +1,6 @@
-# Welcome to the Visualization Space wiki!
+# Welcome to the Vis Space wiki!
 
-![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
+![Vis Space](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Vis%20Space.jpg)
 This wiki will help you use the our room, systems, and networks. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities of Vis Space. This is how we do things in Vis Space!
 
 ***
