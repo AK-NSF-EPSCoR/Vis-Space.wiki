@@ -1,5 +1,3 @@
-## Operating the DTN and using keyboard shortcuts
-
 #### To find the mouse cursor:
 * <kbd>Ctrl</kbd> (both left and right control work)
 
