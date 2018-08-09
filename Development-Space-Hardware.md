@@ -1,4 +1,4 @@
-The DTN Development Space has four powerful computers. One is a mobile DTN setup with seven smaller screens. Two are workstations equipped to run virtual reality systems. The fourth is a Microsoft Surface Studio.
+The Development Space has four powerful computers. One is a seven screen system like the one in Vis Space but with smaller screens. Two are workstations equipped to run virtual reality systems.
 
 ## Hardware Specifications
 
@@ -16,7 +16,7 @@ The DTN Development Space has four powerful computers. One is a mobile DTN setup
 * Storage - 931GB Samsung SSD 850 EVO 1TB (SSD)
 * Audio - NVIDIA High Definition Audio
 
-### Mobile DTN Station - "Wyrm"
+### Smaller Test Station - "Wyrm"
 * Windows 10 Enterprise Workstation
     * Ask for access to the primary login
 * CPU - (12x) Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz 2.40 GHz
@@ -25,14 +25,3 @@ The DTN Development Space has four powerful computers. One is a mobile DTN setup
 * Graphics - (2x) NVIDIA GeGorce GTX TITAN X
 * Storage - 448 GB Intel Raid 1
 * Audio - NVIDIA High Definition Audio
-
-
-### Microsoft Surface Studio - "Scribbles" 
-* Ask for access
-* CPU - (8x) Intel(R) Core(™) i7-6820HQ CPU @ 2.70GHz 2.71GHz
-* RAM - 32.0 GB
-* Motherboard - (... to be done)
-* Graphics - NVIDIA GeForce GTX 980M
-* Storage - 1.81 TB ST2000LM 003 HN-M201RAD
-* Audio - NVIDIA High Definition Audio, Realtek High Definition Audio (SST)
-
