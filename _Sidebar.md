@@ -8,7 +8,7 @@
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
- + [[Presenting Videos in DTN|Presenting Videos in DTN]]
+ + [[Presenting Videos|Presenting Videos in DTN]]
  + [[Physical Access|Physical Access]]
  + [[Sound Control|Sound Control]]
  + [[Contact Us|Contact Us]]
