@@ -1,9 +1,6 @@
-# Raspberry Pi USB Hub Server
+**The Raspberry Pi Touchscreen Device on the podium functions as a USB server. Any USB device plugged into any of its 3 USB ports not marked for Pi use should be automatically relayed to Hydra and pop up on one of the main screens within 5-10 seconds.**
 
-
-#### The Raspberry Pi Touchscreen Device on the DTN podium functions as a USB server. Any USB device plugged into any of its 3 USB ports not marked for Pi use should be automatically relayed to Hydra which is the client, and pop up on one of the main screens within 5-10 seconds.
-
-The bottom right USB port is marked as reserved for the Raspberry Pi itself. This is to use a USB device (such as wireless mouse and keyboard) directly with the Pi, and not relayed to Hydra. Please use this port when mounting USB devices onto the Raspberry Pi.
+The bottom right USB port is marked as reserved for the Raspberry Pi itself. This is to use a USB device directly with the Pi, and not relayed to Hydra. Please use this port when mounting USB devices onto the Raspberry Pi itself.
 
 
 ***
@@ -60,7 +57,7 @@ The bottom right USB port is marked as reserved for the Raspberry Pi itself. Thi
 
 ## If none of the above works:
 
-* Consult DTN support such as Tom or Dayne
+* Consult a staff member for assistance.
 * If support is not available or cannot solve the issue, make use of the following VirtualHere resources:
     * [Official VirtualHere Website](https://www.virtualhere.com/home)
     * [VirtualHere Linux FAQ](https://www.virtualhere.com/oem_faq)
