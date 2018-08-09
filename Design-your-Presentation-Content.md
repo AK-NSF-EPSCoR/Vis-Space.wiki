@@ -19,5 +19,5 @@
 1. For collaboration, **we recommend using shared Google documents** which can be displayed on any screens while being edited from any number of individual laptops.
 1. **For a collaborative shared environment accessible from individual laptops, we recommend using SAGE2**
     * SAGE2 can be used for live content sharing and wireless manipulation from a laptop.
-    * Ask DTN staff for a full introduction to SAGE2 or take a look at [Using SAGE2](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Use-SAGE2).
+    * Ask Vis Space staff for a full introduction to SAGE2 or take a look at [Using SAGE2](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Use-SAGE2).
 1. If you have the time and skill, you can also build web pages using web technologies that can display your interactive content across any number of screens in a web browser window.
