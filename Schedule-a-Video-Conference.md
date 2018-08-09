@@ -22,7 +22,7 @@
 ***
 
 #### For setting up audio conference only:
-1. The DTN Audio System is connected to a phone line which is controlled through the touch panel and via the iPad
+1. The Audio System is connected to a phone line which is controlled through the touch panel and via the iPad
 1. Calls can be made from either interface by opening the "Phone" menu and adding "9" as a prefix to any number outside the university
 1. To receive calls, the system's number is (907) 474-1102 
 
