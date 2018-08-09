@@ -1,6 +1,7 @@
 # [[Home|Home]]
 
 ## Info
+
  + [[Rules|Rules]]
  + [[Storyboard Templates for Content Design|Templates]]
  + [[PowerPoint Templates|PowerPoint Templates]]
@@ -8,7 +9,7 @@
  + [[Network Details|Network Details]]
  + [[Installed Software and Guides|Software]]
  + [[WIFI|WIFI]]
- + [[Presenting Videos|Presenting Videos in DTN]]
+ + [[Presenting Videos|Presenting Videos]]
  + [[Physical Access|Physical Access]]
  + [[Sound Control|Sound Control]]
  + [[Contact Us|Contact Us]]
@@ -21,19 +22,19 @@
  + [[Use SAGE2|Use SAGE2]]
  + [[Schedule a Video Conference|Schedule a Video Conference]]
  + [[Share Screen Content During a Video Conference|Screen Sharing During a Video Conference]]
- + [[Login to DTN Account|Login to DTN account]]
+ + [[Logging Into the Main System|Logging Into the Main System]]
  + [[Get to Desktop|Get to Desktop]]
  + [[Turn the System On and Off|Turning the System On and Off]]
  + [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
- + [[Use Keyboard Shortcuts|Operating the DTN and using keyboard shortcuts]]
- 
-
+ + [[Using Keyboard Shortcuts|Operating Vis Space and Using Keyboard Shortcuts]]
 
 ## Troubleshooting
+
  + [[One or more screens not working|One or more screens not working]]
  + [[Raspberry Pi USB Hub|USB Hub]]
 
 ## Development Space
+
 + [[Development Space Hardware|Development Space Hardware]]
 + [[Development Space Software|Development Space Software]]
 + [[Virtual Reality Observations|Virtual Reality Observations]]
