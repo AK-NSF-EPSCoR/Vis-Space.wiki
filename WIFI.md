@@ -1,1 +1,1 @@
-DTN has its own designated wifi network. Ask a DTN team member for help logging in.
+We have our own designated wifi network. Please ask a staff member for help logging in.
