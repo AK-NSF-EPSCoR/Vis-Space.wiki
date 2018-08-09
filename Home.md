@@ -1,11 +1,11 @@
-# Welcome to the DTN wiki!
+# Welcome to the Visualization Space wiki!
 
 ![](https://www.alaska.edu/epscor/decision-theater-north/DTN.jpg)
-This wiki will help you use the DTN room, system, and network. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities of DTN. This is how we do things at DTN!
+This wiki will help you use the our room, systems, and networks. Navigate to the sidebar for links that will answer your questions, help you troubleshoot, or just to get you acquainted with the capabilities of Vis Space. This is how we do things in Vis Space!
 
 ***
 
-### DTN immersive seven-screen environment is ideal for:
+### Vis Space's immersive seven-screen environment is ideal for:
 * Presenting data and visualization rich content
 * Interactive workshops and table-top exercises
 * Video-conferencing and remote collaboration
@@ -26,6 +26,6 @@ This wiki will help you use the DTN room, system, and network. Navigate to the s
 
 [Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
 
-[DTN Website](http://dtn.alaska.edu)
+[Website](http://dtn.alaska.edu)
 
-Want to reserve the DTN? [Contact Us!]()
+Want to reserve Vis Space? [Contact Us!]()
