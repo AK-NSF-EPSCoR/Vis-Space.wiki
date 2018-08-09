@@ -1,12 +1,10 @@
-## How to Set Up a Video Conference in DTN
-
 #### Third-party solutions:
 * Apart from OIT video-conferencing described below, we also support a number of third-party applications which include:
    * Zoom
    * Google Hangouts + Google Meet
    * Skype
    * GoTo Meeting 
-* If you have an account with any of the above services, you can use your own access in DTN
+* If you have an account with any of the above services or any other service that operates entirely in a modern web browser, you can use that service in Vis Space.
 
 ##### Currently, we recommend using Google Meet
 * Google Meet allows you to set up a meeting room ahead of time and provide participants with a link, allowing asynchronous calls
