@@ -1,7 +1,0 @@
-# Logging into the DTN Computers
-
-## Main Computer (Hydra)
-
-* <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Del</kbd> to open the login view.
-* Username: `.\dtn`
-* Password: DTN login password.
