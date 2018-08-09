@@ -3,10 +3,10 @@
 
 ### www.sage2.sagecommons.org
 
-## To Launch SAGE2 on the DTN Computer:
+## To Launch SAGE2 on the main system:
 
-* In DTN launch the SAGE2 program with an “S2” icon on the desktop
-* It will prompt you for login. The credentials are default:
+* On the main system, launch the SAGE2 program with the “S2” icon in the Start menu.
+* It will prompt you for login. The credentials are:
     * User ID: `sage2`
     * Password: `sage2`
 * An administration Chrome window will open 
@@ -15,7 +15,7 @@
 * Once SAGE launches, it will play a short tune and a grey canvas will appear across all the screens. This can be minimized and manipulated as any other application and window. So even with SAGE running, you can still run other programs on the computer such as web browsers, videos, or presentations. Use ALT+TAB to cycle between them.
 
 ## To access and manipulate SAGE from your laptop:
-* You have to be connected to a UAF network, preferably "DTN" if you're in DTN
+* You have to be connected to a UAF network, preferably "DTN" if you're in Vis Space.
 * On your laptop, open Google Chrome (Other browsers are discouraged, Chrome works the best)
 * In your web address bar type the following address _exactly_: <kbd>https://hydra.dtn.alaska.edu:9090</kbd>
 * You will get a warning saying “Your connection is not private”
