@@ -1,7 +1,7 @@
 # [[Home|Home]]
 
 ## Info
- + [[Rules|DTN Rules]]
+ + [[Rules|Rules]]
  + [[Storyboard Templates for Content Design|Templates]]
  + [[PowerPoint Templates|PowerPoint Templates]]
  + [[Hydra Tech Details|Hydra Tech Details]]
