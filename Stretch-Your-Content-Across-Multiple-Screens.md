@@ -10,7 +10,7 @@ This guide walks you through using our Multi-Screen Presenter PowerPoint plugin 
 * Press either the "From Beginning" or "From Current Slide" button to launch your presentation
 
 ### Creating a custom PowerPoint slide for 7 screens 
-* Before starting from scratch, we recommend you use our custom PowerPoint theme built for DTN in the PowerPoint slide master: [**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+* Before starting from scratch, we recommend you use our custom PowerPoint theme built for our screens: [**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
 * To create on from scratch:
 * Go to the “Design” Tab > Click “Slide Size” > “Custom Slide Size” > **Set Width to 56 inches and Height to 4.5 inches !!!**
 * This will resize the presentation slides into one long skinny slide that can be stretched across all 7 screens
