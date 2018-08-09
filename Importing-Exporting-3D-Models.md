@@ -1,5 +1,4 @@
-# Importing and Exporting 3D Models for DTN
-This tutorial will be a quick rundown of the steps needed to obtain models that can be used in software for the DTN. This is largely directed at individuals who are intending to design software for presentations, or to properly use models found or purchased from online databases.
+This tutorial will be a quick rundown of the steps needed to obtain models that can be used in Vis Space with the software we have. This is largely directed at individuals who are intending to design software for presentations, or to properly use models found or purchased from online databases.
 
 The software used will primarily be Blender as an extensive free resource, however there are a myriad of other modeling programs such as Zbrush, Maya, and SketchUp depending on the user's needs.
 
@@ -25,7 +24,7 @@ The software used will primarily be Blender as an extensive free resource, howev
 ## Use Cases
 
 ### Development Software
-* Software Development engines such as Unity or Unreal engine can take a few file types, however .obj and .fbx are the most straightforward to use. For any software developed for the DTN, export models as one of the above types, and then import it into the projects through the use of file folders or importing directly through the engine.
+* Software Development engines such as Unity or Unreal engine can take a few file types, however .obj and .fbx are the most straightforward to use. For any software developed for Vis Space, export models as one of the above types, and then import it into the projects through the use of file folders or importing directly through the engine.
 
 ### Google Tilt Brush
 * The Google Tilt Brush software allows users to import models into the application so that they can be made a part of the scene and drawn around or upon. It uses .obj models, and has a relatively simple import process. 
