@@ -27,7 +27,7 @@
     * Double integral grapher
 * To use this tool, you will need to use Unity 5.6.2f1. Please ask Tom for assistance if you'd like to try it
 
-# DTN - Steam Software
+# Software on Steam
 ### Educational
 * Edmersiv
 * The Body VR: Journey Inside of a Cell
