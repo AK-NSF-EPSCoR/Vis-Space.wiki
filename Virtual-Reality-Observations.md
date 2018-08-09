@@ -59,11 +59,11 @@ Original Google Doc: https://docs.google.com/document/d/1P5EAwMtoTZj_6k-oTsxImDg
 ## Live-streaming
 
 ### Overview
-* In regards to livestreaming to youtube using a Theta device or an alternative, there is an unavoidable lag due to the 
-  stream being encoded for viewing by youtube’s systems.
-    * This delay averaged about 20 seconds using the DTN network, which has more than enough bandwidth to handle the 
+* In regards to livestreaming to YouTube using a Theta device or an alternative, there is an unavoidable lag due to the 
+  stream being encoded for viewing by YouTube’s systems.
+    * This delay averaged about 20 seconds using campus networks, which has more than enough bandwidth to handle the 
       streaming on its own.
-* Unfortunately, this eliminates any prospect of livestreaming a room such as the DTN for discussion in real time, at 
+* Unfortunately, this eliminates any prospect of livestreaming a room such as this for discussion in real time, at 
   least with the current technology readily available. 
     * Google hangouts could be used for synchronous chat and discussion along with the video, however their audio would be 
       out of sync with the video, effectively removing any use for the video at all.
@@ -108,8 +108,8 @@ Original Google Doc: https://docs.google.com/document/d/1P5EAwMtoTZj_6k-oTsxImDg
 ## Extended Display Mirrors
 * With the HTC Vive, there is a "mirror" window on the monitor that allows others in the room to see what the Vive user is 
   looking at in the headset.
-* Using the DTN DevSpace computer “Worm” we wanted to see how feasible it was to fullscreen that mirror and, if possible, 
-  extend it across multiple monitors. The possible use case we were looking at was to allow others in the DTN to see a 
+* Using the DevSpace computer "Wyrm" we wanted to see how feasible it was to fullscreen that mirror and, if possible, 
+  extend it across multiple monitors. The possible use case we were looking at was to allow others in Vis Space to see a 
   180 degree view of what a headset wearer in the middle of the room was looking at across the seven screens as a 
   potential way of helping to visualize concepts.
 
