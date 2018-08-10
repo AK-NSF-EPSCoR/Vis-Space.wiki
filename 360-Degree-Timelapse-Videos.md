@@ -8,10 +8,9 @@ However, the camera's videos are limited 1920x960 resolution and the Theta+ app 
 The workaround is to use interval shooting to capture as many images as you'd like at the 5376x2688 to  full resolution and then stitch them
 together manually into an HD video. There are few GUI solutions (especially open-source/free) which let you do this with ease. Here's how you do it:
 
-
 ## Set up interval shooting on your Ricoh Theta S
-This step is specific to the Theta s, but the rest of the tutorial applies to any series of 360° images
 
+This step is specific to the Theta s, but the rest of the tutorial applies to any series of 360° images
 
 * Once you choose a location, set up the camera on a tripod and connect to it with your smartphone, go to the shooting settings and choose interval shooting
 * This lets you set the number of images to capture and the interval between them. Unfortunately, the maximum number of images is currently 200
@@ -23,7 +22,6 @@ have juice for about 1.5 hours of shooting. Which in my case was about 600 image
     [extenders](https://www.amazon.com/dp/B01HH432W4?tag=0506-tps-20)
 
 ## Transfer and organize files
-
 
 * Once you are done capturing images and transferring them to your computer, you will need to make sure they are all sequentially named so FFmpeg can handle the entire series
 * In my case, I had to delete a couple images and then rename all of them starting with Image_0001.JPG to Image_0585.JPG Make sure you have an extra '0' digit 
@@ -66,7 +64,6 @@ the equirectangular 2:1 ratio
 
 ## Last step - inject 360 metadata
 
-
 * When the video comes out of FFmpeg, it has no 360 spatial metadata, so YouTube or any other video player won't recognize it as a 360°
 equirectangular video
 * To fix this, we will use an awesome tool developed by Google - [The Spatial Media Metadata Injector](https://github.com/google/spatial-media/releases)
@@ -79,10 +76,3 @@ equirectangular video
 Note that the Ricoh Theta desktop app will not recognize or play this as a 360° video. 
 
 #### [Here is our finished video](https://www.youtube.com/watch?v=QFVkUI-o-Cc)
-
-
-
-
-
-
-
