@@ -8,7 +8,7 @@
 
 ##### Currently, we recommend using Google Meet
 * Google Meet allows you to set up a meeting room ahead of time and provide participants with a link, allowing asynchronous calls
-* Please go [here to learn how to share screen content](https://github.com/AK-NSF-EPSCoR/DTN/wiki/Screen-Sharing-During-a-Video-Conference)
+* Please go [[here to learn how to share screen content|Screen Sharing During a Video Conference]]
 
 ***
 
