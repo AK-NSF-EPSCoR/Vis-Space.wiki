@@ -11,13 +11,13 @@ The bottom right USB port is marked as reserved for the Raspberry Pi itself. Thi
 
 * First, make sure the VirtualHere client is running on Hydra by checking the icons in the bottom right corner of the Windows taskbar. 
 
-    ![VIrtualHereWin](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/VH.png)
+    ![VIrtualHereWin](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/VH.png)
 
 * The client should run automatically on startup, but if it is not running for some reason, please launch it by either searching for it in the Start menu or launching it from the Frequently Used Applications folder. 
 * Do not reboot the computer (Hydra), especially if you do not have log-in access. 
 * If the client is running, double-click the VirtualHere icon in the Taskbar to open the client window and check that it is connected to the Raspberry Pi server called "Raspberry Hub"
 
-    ![RaspberryHub](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/Capture.PNG)
+    ![RaspberryHub](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/Capture.PNG)
 
 ***
 
@@ -43,15 +43,15 @@ The bottom right USB port is marked as reserved for the Raspberry Pi itself. Thi
 * If you executed all of the above steps, made sure both the Windows Client and the Pi Server are running, but the Client still cannot see the "Raspberry Hub", go through the following steps:
     * On Hydra, open the VirtualHere Client from the Windows Taskbar > right-click "USB Hubs" > click "Specify Hubs..."
 
-    ![Specify Hubs](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/SpecifyHubs.png)
+    ![Specify Hubs](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/SpecifyHubs.png)
 
     * In the window that pops up, check the "Hubs" tab and make sure the IP address of the Hub `10.25.101.201:7575` is listed. If it isn't, add it with the "Add" button
 
-    ![Listed Hub](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/hubs.PNG)
+    ![Listed Hub](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/hubs.PNG)
 
     * Lastly, in the same window in the "Advanced" tab, make sure the "Enable Reverse Connections" box is checked
 
-    ![AdvancedHubs](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/Files_for_Wiki/AdvancedHubs.PNG)
+    ![Advanced Hubs](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/AdvancedHubs.PNG)
 
 *** 
 
