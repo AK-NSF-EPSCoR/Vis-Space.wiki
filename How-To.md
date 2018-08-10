@@ -1,5 +1,0 @@
-### [[Login to the Main System|Logging Into the Main System]]
-### [[Get to Desktop|Get to Desktop]]
-### [[Turn the System On and Off|Turning the System On and Off]]
-### [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
-### [[Operate Vis Space using Keyboard Shortcuts|Operating Vis Space and Using Keyboard Shortcuts]]
