@@ -1,5 +1,5 @@
-### [[Login to the Main System|Login to DTN account]]
+### [[Login to the Main System|Logging Into the Main System]]
 ### [[Get to Desktop|Get to Desktop]]
 ### [[Turn the System On and Off|Turning the System On and Off]]
 ### [[Change Wallpaper to Black|Change Wallpaper to Black (and why)]]
-### [[Operate Vis Space using keyboard shortcuts and stretch PowerPoint over 7 screens|Operating the DTN and using keyboard shortcuts]]
+### [[Operate Vis Space using Keyboard Shortcuts|Operating Vis Space and Using Keyboard Shortcuts]]
