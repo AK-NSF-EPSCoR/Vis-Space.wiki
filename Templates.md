@@ -1,23 +1,23 @@
 # Storyboard Template Downloads
 
 ### Template Example Image
-![](https://raw.githubusercontent.com/AK-NSF-EPSCoR/DTN/master/DTN_Documentation/ExampleTemplate.png)
+![](https://raw.githubusercontent.com/AK-NSF-EPSCoR/Vis-Space/master/DTN_Documentation/ExampleTemplate.png)
 
 ## File Downloads
 
 #### PDF
-* [Large Cell Sizes](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/DTN_Documentation/DTN_StoryBoard_Template_LargePDF.pdf)
-* [Small Cell Sizes](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/DTN_Documentation/DTN_StoryBoard_Template_SmallPDF.pdf)
+* [Large Cell Sizes](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/DTN_Documentation/DTN_StoryBoard_Template_LargePDF.pdf)
+* [Small Cell Sizes](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/DTN_Documentation/DTN_StoryBoard_Template_SmallPDF.pdf)
 
 #### Excel .xlsx
-* [Editable Excel Spreadsheet](https://github.com/AK-NSF-EPSCoR/decision-theater-north/raw/master/DTN_Documentation/DTN_StoryBoard_Template.xlsx)
+* [Editable Excel Spreadsheet](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/DTN_Documentation/DTN_StoryBoard_Template.xlsx)
 * Includes multiple sheets with both large and small cell sizes
 
 #### Google Drive
 * [Shared Google Sheets Document](https://docs.google.com/spreadsheets/d/1kAirIt75Fcav18fodXAVPcbQsS-9wmvTOMQ9r7u66t0/edit?usp=sharing)
 * Includes multiple sheets with both large and small cell sizes
 
-[Click Here for Tips on Creating and Organizing your Presentation Content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Design-your-Presentation-Content)
+[[Click Here for Tips on Creating and Organizing your Presentation Content|Design your Presentation Content]]
 
 ### For PowerPoint Templates see below
-[**Download PowerPoint templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+**[[Download PowerPoint Templates|PowerPoint Templates]]**
