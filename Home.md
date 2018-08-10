@@ -17,15 +17,14 @@ This wiki will help you use the our room, systems, and networks. Navigate to the
 
 ***
 
-[Click Here for Tips on Creating and Organizing your Presentation Content](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Design-your-Presentation-Content)
+[[Click Here for Tips on Creating and Organizing your Presentation Content|Design Your Presentation Content]]
 
-[**Download storyboard templates**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Templates)
+**[[Download Storyboard Templates|Templates]]**
 
-[**Download PowerPoint template**](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/PowerPoint-Templates)
+**[[Download PowerPoint Template|PowerPoint Templates]]**
 
-
-[Learn about our Virtual Reality Capabilities](https://github.com/AK-NSF-EPSCoR/decision-theater-north/wiki/Virtual-Reality-Observations)
+[[Learn about our Virtual Reality Capabilities|Virtual Reality Observations]]
 
 [Website](http://dtn.alaska.edu)
 
-Want to reserve Vis Space? [Contact Us!]()
+Want to reserve Vis Space? [Contact Us!](http://dtn.alaska.edu/contact)
