@@ -18,8 +18,7 @@
 
 ## Standalone Software
 ### Calcflow
-* https://github.com/AK-NSF-EPSCoR/calcflow
-* Forked from: https://github.com/matryx/calcflow
+* Source code: https://github.com/matryx/calcflow
 * The repository contains the open-sourced code to Calcflow, a powerful mathematical visualization tool designed to give students, educators, and engineers a better grasp on some of the most difficult concepts in vector calculus. Utilizing the best UI/UX theory, Calcflow is an intuitive VR interface for vector calculus and is used by scientists and engineers for both educational and commercial applications. Some core features:
     *Parametric graphing utility designed to map points in 2D space into 3D by defining (x,y,z) as a function of parameters u and v. Recent functionality also includes the ability to map from 1D to 3D.
     * Vector field utility
