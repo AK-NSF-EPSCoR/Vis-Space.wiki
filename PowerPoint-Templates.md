@@ -5,7 +5,7 @@
 
 ***
 ## Custom Theme for 7 Screens
-### [**PowerPoint Theme**](https://github.com/AK-NSF-EPSCoR/DTN/raw/master/Files_for_Wiki/Vis%20Space%20Theme.thmx)
+### [**PowerPoint Theme**](https://github.com/AK-NSF-EPSCoR/Vis-Space/raw/master/Files_for_Wiki/Vis%20Space%20Theme.thmx)
 * This theme contains custom guides to visually separate your content into 7 screens. To enable these in PowerPoint go to the "View" Tab and check "Guides"
     * Your content will snap to the guides
     * An alternative is to create a table with one row and seven columns and stretch it yourself across the entire slide
