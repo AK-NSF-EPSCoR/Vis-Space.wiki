@@ -11,7 +11,7 @@
     * Password: `sage2`
 * An administration Chrome window will open 
 * To launch sage, click `Start` in the `Launch SAGE2` section
-* At the moment, SAGE is configured to launch across all 7 screens. If you would like to change that, let Tom know.
+* At the moment, SAGE is configured to launch across all 7 screens. If you would like to change that, let any Vis Space staff member know.
 * Once SAGE launches, it will play a short tune and a grey canvas will appear across all the screens. This can be minimized and manipulated as any other application and window. So even with SAGE running, you can still run other programs on the computer such as web browsers, videos, or presentations. Use ALT+TAB to cycle between them.
 
 ## To access and manipulate SAGE from your laptop:
